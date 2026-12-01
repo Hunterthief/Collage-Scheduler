@@ -275,52 +275,6 @@
       ]
     },
     {
-      "id": "pharmd-s5-drug-information-final-practical-exam-a-2026-12-06",
-      "courseId": "02-06-09305",
-      "type": "examination",
-      "title": { "en": "Drug Information — Final Practical Exam (Group A)" },
-      "day": "Sunday",
-      "date": "2026-12-06",
-      "sessions": [
-        { "group": 2, "subdivision": "A", "start": "09:00", "end": "10:50" },
-        { "group": 1, "subdivision": "A", "start": "11:00", "end": "12:50" },
-        { "group": 3, "subdivision": "A", "start": "13:00", "end": "14:50" }
-      ],
-      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
-      "shorthand": "PN 0 Drug Information (Final Practical)",
-      "displayCode": "Drug Information — Final Practical Exam, Group A (Sun 6/12)",
-      "validFrom": null,
-      "validUntil": null,
-      "sourceReview": [
-        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 12 = Final Practical Exam for Group A on 2026-12-06 (and week 13 = Group B on 2026-12-13). Previously flagged as 'listed but not materialized'; now encoded." },
-        { "code": "TIME_INHERITED_FROM_SECTION", "detail": "The content PDF gives the exam DATE and A/B half but NO clock time. Per the standing rule (exams with no time inherit the section's timing; never all-day), the bands are copied from the DI tutorial section (A-half pattern: g2 09-10:50, g1 11-12:50, g3 13-14:50, Computer Hall New 0). This is the real attended window, so it correctly blocks the grid (true busy, not fabricated). If the department later prints different per-group exam hours, override these bands." },
-        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly (DI-A g1 11-12:50 vs BP g1 09-10:50, etc.); no student double-booked, same as every DI tutorial Sunday." }
-      ]
-    },
-    {
-      "id": "pharmd-s5-drug-information-final-practical-exam-b-2026-12-13",
-      "courseId": "02-06-09305",
-      "type": "examination",
-      "title": { "en": "Drug Information — Final Practical Exam (Group B)" },
-      "day": "Sunday",
-      "date": "2026-12-13",
-      "sessions": [
-        { "group": 2, "subdivision": "B", "start": "09:00", "end": "10:50" },
-        { "group": 1, "subdivision": "B", "start": "11:00", "end": "12:50" },
-        { "group": 3, "subdivision": "B", "start": "13:00", "end": "14:50" }
-      ],
-      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
-      "shorthand": "PN 0 Drug Information (Final Practical)",
-      "displayCode": "Drug Information — Final Practical Exam, Group B (Sun 13/12)",
-      "validFrom": null,
-      "validUntil": null,
-      "sourceReview": [
-        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 13 = Final Practical Exam for Group B on 2026-12-13. Now encoded (was previously 'listed but not materialized')." },
-        { "code": "TIME_INHERITED_FROM_SECTION", "detail": "No clock time in the source; bands inherited from the DI tutorial section (B-half pattern: g2 09-10:50, g1 11-12:50, g3 13-14:50, Computer Hall New 0) per the standing rule. Within term end 2026-12-17. Override if the department prints different hours." },
-        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly; no student double-booked." }
-      ]
-    },
-    {
       "id": "pharmd-s5-pharmaceutics-iii-practical-w1",
       "courseId": "02-06-01304",
       "type": "practical",
