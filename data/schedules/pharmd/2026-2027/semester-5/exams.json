@@ -118,17 +118,21 @@
         "en": "Final practical exam for Drug Information, Group A, as listed in the department tutorial schedule."
       },
       "week": 12,
+      "day": "Sunday",
       "date": "2026-12-06",
-      "allDay": true,
-      "location": null,
       "sessions": [
-        { "group": 1, "subdivision": "A" },
-        { "group": 2, "subdivision": "A" },
-        { "group": 3, "subdivision": "A" }
+        { "group": 2, "subdivision": "A", "start": "09:00", "end": "10:50" },
+        { "group": 1, "subdivision": "A", "start": "11:00", "end": "12:50" },
+        { "group": 3, "subdivision": "A", "start": "13:00", "end": "14:50" }
       ],
+      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
+      "shorthand": "PN 0 Drug Information (Final Practical)",
+      "displayCode": "Drug Information — Final Practical Exam, Group A (Sun 6/12)",
       "sourceReview": [
-        { "code": "TIME_UNCONFIRMED", "detail": "The Drug Information tutorial PDF gives the date and group, but does not provide an exam time." },
-        { "code": "LOCATION_UNCONFIRMED", "detail": "The Drug Information tutorial PDF does not provide the final practical exam room or building." }
+        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 12 = Final Practical Exam for Group A on 2026-12-06. Canonical home is exams.json (alongside the mid-terms and Quiz-1); the duplicate dated copy previously added to practicals.json is REMOVED so the exam is not emitted twice (no double-busy, no phantom same-course overlap)." },
+        { "code": "TIME_INHERITED_FROM_SECTION_NO_ALLDAY", "detail": "The content PDF gives the date and A/B half but NO clock time, and the prior record was allDay:true. Per the standing rule (no time -> inherit the section's timing; allDay banned), the bands are copied from the DI tutorial section A-half pattern (g2 09-10:50, g1 11-12:50, g3 13-14:50). This is the real attended window, so it blocks the grid as true busy. Override if the department prints different per-group exam hours." },
+        { "code": "LOCATION_INHERITED_FROM_SECTION", "detail": "Room not printed for the final; Computer Hall (New 0) inherited from the DI practical-section sessions (a Drug Information practical exam is held where the practical sections are held), flagged not asserted. Replaces the prior LOCATION_UNCONFIRMED null." },
+        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly on 2026-12-06 (DI-A g1 11-12:50 vs BP g1 09-10:50, etc.); no student double-booked, same as every DI tutorial Sunday." }
       ]
     },
     {
@@ -140,17 +144,21 @@
         "en": "Final practical exam for Drug Information, Group B, as listed in the department tutorial schedule."
       },
       "week": 13,
+      "day": "Sunday",
       "date": "2026-12-13",
-      "allDay": true,
-      "location": null,
       "sessions": [
-        { "group": 1, "subdivision": "B" },
-        { "group": 2, "subdivision": "B" },
-        { "group": 3, "subdivision": "B" }
+        { "group": 2, "subdivision": "B", "start": "09:00", "end": "10:50" },
+        { "group": 1, "subdivision": "B", "start": "11:00", "end": "12:50" },
+        { "group": 3, "subdivision": "B", "start": "13:00", "end": "14:50" }
       ],
+      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
+      "shorthand": "PN 0 Drug Information (Final Practical)",
+      "displayCode": "Drug Information — Final Practical Exam, Group B (Sun 13/12)",
       "sourceReview": [
-        { "code": "TIME_UNCONFIRMED", "detail": "The Drug Information tutorial PDF gives the date and group, but does not provide an exam time." },
-        { "code": "LOCATION_UNCONFIRMED", "detail": "The Drug Information tutorial PDF does not provide the final practical exam room or building." }
+        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 13 = Final Practical Exam for Group B on 2026-12-13. Canonical home is exams.json; the duplicate dated copy previously added to practicals.json is REMOVED to avoid double emission. Within term end 2026-12-17." },
+        { "code": "TIME_INHERITED_FROM_SECTION_NO_ALLDAY", "detail": "No clock time in the source and the prior record was allDay:true; per the standing rule the bands are inherited from the DI tutorial section B-half pattern (g2 09-10:50, g1 11-12:50, g3 13-14:50), timed (never all-day), blocking the real slot as true busy. Override if the department prints different hours." },
+        { "code": "LOCATION_INHERITED_FROM_SECTION", "detail": "Computer Hall (New 0) inherited from the DI practical-section sessions, flagged; replaces the prior LOCATION_UNCONFIRMED null." },
+        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly on 2026-12-13; no per-student clash." }
       ]
     }
   ]
