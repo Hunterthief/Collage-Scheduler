@@ -8,8 +8,8 @@ X-WR-TIMEZONE:Africa/Cairo
 X-WR-CALDESC:Static college schedule feed.
 BEGIN:VEVENT
 UID:college:fall-2026-registration-no-penalty:2026-09-12
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:71325829
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20260912
@@ -24,8 +24,8 @@ DESCRIPTION:Type: college-event\nAll-day\nStart of course registration and
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-start-of-classes:2026-09-19
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:32098165
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20260919
@@ -36,8 +36,8 @@ DESCRIPTION:Type: college-event\nAll-day\nTeaching begins (Week 1\, 19/9/20
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-incomplete-exams-start:2026-09-19
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:64256243
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20260919
@@ -48,8 +48,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-09-19:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20260919T120000Z
@@ -64,8 +64,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-09-20:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20260920T100000Z
@@ -83,19 +83,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-09-20:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20260920T120000Z
@@ -108,8 +111,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-09-21:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20260921T070000Z
@@ -127,8 +130,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-09-21:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20260921T080000Z
@@ -141,8 +144,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-09-21:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20260921T100000Z
@@ -155,8 +158,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-09-21:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20260921T110000Z
@@ -168,9 +171,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-09-22:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-09-22:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20260922T100000Z
@@ -180,13 +183,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-09-22:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20260922T120000Z
@@ -198,10 +206,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-09-23:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-09-23:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20260923T060000Z
@@ -212,12 +220,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-09-23:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20260923T120000Z
@@ -230,8 +243,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-09-26:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20260926T120000Z
@@ -246,8 +259,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-09-27:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20260927T100000Z
@@ -265,19 +278,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-09-27:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20260927T120000Z
@@ -290,8 +306,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-09-28:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20260928T070000Z
@@ -309,8 +325,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-09-28:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20260928T080000Z
@@ -323,8 +339,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-09-28:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20260928T100000Z
@@ -337,8 +353,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-09-28:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20260928T110000Z
@@ -350,9 +366,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-09-29:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-09-29:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20260929T100000Z
@@ -362,13 +378,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-09-29:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20260929T120000Z
@@ -380,10 +401,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-09-30:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-09-30:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20260930T060000Z
@@ -394,12 +415,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-09-30:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-phytochemistry-i-practical-w1:2026-09-30:2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:94381332
 STATUS:CONFIRMED
 DTSTART:20260930T080000Z
@@ -410,12 +436,20 @@ CATEGORIES:02-06-06304
 DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
  Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
  ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+ nd = B. Mid-term week is skipped and does not count in the pattern.\nRevie
+ w: WED_2026_11_25_AND_2026_12_02_SUPERSEDED_BY_EXAMS - Windowed to end 202
+ 6-11-24 so the rotation does not emit on Wed 2026-11-25 (A-half practical 
+ exam)\; the second fragment resumes 2026-12-03 so Wed 2026-12-02 (B-half p
+ ractical exam) is also excluded. Rotation phase is semester-week-derived (
+ startWeek/excludeBlackouts index calendar teaching weeks\, not event-local
+  weeks)\, so the validity gap gates emission without inverting A/B on the 
+ remaining Wednesdays. The exam events carry the A/B-by-date explicitly (25
+ /11=A\, 2/12=B).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-09-30:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20260930T120000Z
@@ -428,8 +462,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-registration-end-no-penalty:2026-10-01
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:32959742
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261001
@@ -440,8 +474,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-incomplete-exams-end:2026-10-01
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:12803029
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261001
@@ -452,8 +486,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-late-registration-add-drop:2026-10-03
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:83805642
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261003
@@ -465,8 +499,8 @@ DESCRIPTION:Type: college-event\nAll-day\nLate Course Registration\; Paymen
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-10-03:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261003T120000Z
@@ -482,8 +516,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-tutorial-w03-b-2026-10-04:2026-10-04
  :2:B:09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10601454
 STATUS:CONFIRMED
 DTSTART:20261004T060000Z
@@ -500,8 +534,8 @@ DESCRIPTION:Title: Drug Information Tutorial (B) - Intro & Request Form\nTy
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-10-04:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261004T100000Z
@@ -519,19 +553,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-10-04:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261004T120000Z
@@ -544,8 +581,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-10-05:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20261005T070000Z
@@ -563,8 +600,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-10-05:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261005T080000Z
@@ -577,8 +614,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-10-05:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261005T100000Z
@@ -591,8 +628,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-10-05:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261005T110000Z
@@ -605,8 +642,8 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-holiday-6-october:2026-10-06
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:31863243
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261006
@@ -618,9 +655,9 @@ DESCRIPTION:Type: college-event\nAll-day\nOfficial holiday. Source marks th
  ange upon confirmation'.\nReview: SCOPE_ALL_TEMPORAL
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-10-06:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-10-06:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261006T100000Z
@@ -630,13 +667,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-10-06:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261006T120000Z
@@ -648,10 +690,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-10-07:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-10-07:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261007T060000Z
@@ -662,13 +704,18 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-chemsketch-2026-10-07:2026-10-07:2:B:13:0
  0
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:43024056
 STATUS:CONFIRMED
 DTSTART:20261007T100000Z
@@ -682,8 +729,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-chemsketch-2026-10-07:2026-10-07:2:B:14:0
  0
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:6210982
 STATUS:CONFIRMED
 DTSTART:20261007T110000Z
@@ -696,8 +743,8 @@ DESCRIPTION:Title: Drug Design (ChemSketch)\nType: practical\nCourse: 02-06
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-10-07:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261007T120000Z
@@ -710,8 +757,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-penalty-1-withdrawal-start:2026-10-10
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:6107251
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261010
@@ -723,8 +770,8 @@ DESCRIPTION:Type: college-event\nAll-day\nPayment of fees with Penalty 1\;
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-10-10:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261010T120000Z
@@ -739,8 +786,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-10-11:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261011T100000Z
@@ -758,19 +805,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-10-11:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261011T120000Z
@@ -783,8 +833,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-10-12:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20261012T070000Z
@@ -802,8 +852,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-10-12:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261012T080000Z
@@ -816,8 +866,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-10-12:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261012T100000Z
@@ -830,8 +880,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-10-12:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261012T110000Z
@@ -843,9 +893,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-10-13:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-10-13:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261013T100000Z
@@ -855,13 +905,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-10-13:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261013T120000Z
@@ -873,10 +928,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-10-14:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-10-14:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261014T060000Z
@@ -887,12 +942,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-10-14:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-phytochemistry-i-practical-w1:2026-10-14:2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:94381332
 STATUS:CONFIRMED
 DTSTART:20261014T080000Z
@@ -903,12 +963,20 @@ CATEGORIES:02-06-06304
 DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
  Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
  ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+ nd = B. Mid-term week is skipped and does not count in the pattern.\nRevie
+ w: WED_2026_11_25_AND_2026_12_02_SUPERSEDED_BY_EXAMS - Windowed to end 202
+ 6-11-24 so the rotation does not emit on Wed 2026-11-25 (A-half practical 
+ exam)\; the second fragment resumes 2026-12-03 so Wed 2026-12-02 (B-half p
+ ractical exam) is also excluded. Rotation phase is semester-week-derived (
+ startWeek/excludeBlackouts index calendar teaching weeks\, not event-local
+  weeks)\, so the validity gap gates emission without inverting A/B on the 
+ remaining Wednesdays. The exam events carry the A/B-by-date explicitly (25
+ /11=A\, 2/12=B).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-10-14:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261014T120000Z
@@ -921,8 +989,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-penalty-2:2026-10-17
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:31865473
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261017
@@ -933,8 +1001,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-10-17:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261017T120000Z
@@ -950,8 +1018,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-tutorial-w05-b-2026-10-18:2026-10-18
  :2:B:09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10601454
 STATUS:CONFIRMED
 DTSTART:20261018T060000Z
@@ -968,8 +1036,8 @@ DESCRIPTION:Title: Drug Information Tutorial (B) - Structure Approach\nType
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-10-18:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261018T100000Z
@@ -987,19 +1055,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-10-18:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261018T120000Z
@@ -1012,8 +1083,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-10-19:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20261019T070000Z
@@ -1031,8 +1102,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-10-19:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261019T080000Z
@@ -1045,8 +1116,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-10-19:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261019T100000Z
@@ -1059,8 +1130,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-10-19:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261019T110000Z
@@ -1072,9 +1143,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-10-20:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-10-20:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261020T100000Z
@@ -1084,13 +1155,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-10-20:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261020T120000Z
@@ -1102,10 +1178,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-10-21:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-10-21:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261021T060000Z
@@ -1116,13 +1192,18 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-chemsketch-2026-10-21:2026-10-21:2:B:13:0
  0
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:43024056
 STATUS:CONFIRMED
 DTSTART:20261021T100000Z
@@ -1140,8 +1221,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-chemsketch-2026-10-21:2026-10-21:2:B:14:0
  0
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:6210982
 STATUS:CONFIRMED
 DTSTART:20261021T110000Z
@@ -1158,8 +1239,8 @@ DESCRIPTION:Title: Drug Design (ChemSketch)\nType: practical\nCourse: 02-06
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-10-21:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261021T120000Z
@@ -1172,8 +1253,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-penalty-3-cancellation:2026-10-24
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:5911776
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261024
@@ -1185,8 +1266,8 @@ DESCRIPTION:Type: college-event\nAll-day\nPayment of fees with Penalty 3\;
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-10-24:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261024T120000Z
@@ -1201,8 +1282,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-10-25:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261025T100000Z
@@ -1220,19 +1301,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-10-25:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261025T120000Z
@@ -1245,8 +1329,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-early:2026-10-26:2:B:10:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:98057163
 STATUS:CONFIRMED
 DTSTART:20261026T070000Z
@@ -1264,8 +1348,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-10-26:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261026T080000Z
@@ -1278,8 +1362,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-10-26:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261026T100000Z
@@ -1292,8 +1376,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-10-26:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261026T110000Z
@@ -1305,9 +1389,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-10-27:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-10-27:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261027T100000Z
@@ -1317,13 +1401,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-10-27:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261027T120000Z
@@ -1335,10 +1424,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-10-28:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-10-28:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261028T060000Z
@@ -1349,12 +1438,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-10-28:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-phytochemistry-i-practical-w1:2026-10-28:2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:94381332
 STATUS:CONFIRMED
 DTSTART:20261028T080000Z
@@ -1365,12 +1459,20 @@ CATEGORIES:02-06-06304
 DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
  Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
  ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+ nd = B. Mid-term week is skipped and does not count in the pattern.\nRevie
+ w: WED_2026_11_25_AND_2026_12_02_SUPERSEDED_BY_EXAMS - Windowed to end 202
+ 6-11-24 so the rotation does not emit on Wed 2026-11-25 (A-half practical 
+ exam)\; the second fragment resumes 2026-12-03 so Wed 2026-12-02 (B-half p
+ ractical exam) is also excluded. Rotation phase is semester-week-derived (
+ startWeek/excludeBlackouts index calendar teaching weeks\, not event-local
+  weeks)\, so the validity gap gates emission without inverting A/B on the 
+ remaining Wednesdays. The exam events carry the A/B-by-date explicitly (25
+ /11=A\, 2/12=B).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-10-28:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261028T120000Z
@@ -1383,8 +1485,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-midterm-exam-window:2026-10-31
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:89518333
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261031
@@ -1397,8 +1499,8 @@ DESCRIPTION:Type: college-event\nAll-day\nMid-term examination week (Week 7
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-pharmaceutics-iii:2026-10-31:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:3025812
 STATUS:CONFIRMED
 DTSTART:20261031T090000Z
@@ -1411,8 +1513,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: examination\nCourse: 02-06-0130
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-drug-design:2026-11-01:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:77161796
 STATUS:CONFIRMED
 DTSTART:20261101T090000Z
@@ -1425,8 +1527,8 @@ DESCRIPTION:Title: Drug Design\nType: examination\nCourse: 02-06-05305\nGro
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-scientific-writing:2026-11-02:2:B:12:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:33015102
 STATUS:CONFIRMED
 DTSTART:20261102T100000Z
@@ -1439,8 +1541,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: exami
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-drug-information:2026-11-02:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:40116734
 STATUS:CONFIRMED
 DTSTART:20261102T110000Z
@@ -1454,8 +1556,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-pharmaceutical-microbiology:2026-11-03:2:B:12
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:68894136
 STATUS:CONFIRMED
 DTSTART:20261103T100000Z
@@ -1468,8 +1570,8 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: examination\nCourse:
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-phytochemistry-i:2026-11-04:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:3997943
 STATUS:CONFIRMED
 DTSTART:20261104T090000Z
@@ -1482,8 +1584,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: examination\nCourse: 02-06-06304
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-midterm-basic-pharmacology:2026-11-05:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:56744574
 STATUS:CONFIRMED
 DTSTART:20261105T090000Z
@@ -1496,8 +1598,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: examination\nCourse: 02-06-023
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-11-07:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261107T130000Z
@@ -1513,8 +1615,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-tutorial-w08-b-2026-11-08:2026-11-08
  :2:B:09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10601454
 STATUS:CONFIRMED
 DTSTART:20261108T070000Z
@@ -1533,8 +1635,8 @@ DESCRIPTION:Title: Drug Information Tutorial (B) - Tertiary Search\, EKB &
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-11-08:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261108T110000Z
@@ -1552,19 +1654,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-11-08:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261108T130000Z
@@ -1577,8 +1682,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-11-09:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261109T090000Z
@@ -1591,8 +1696,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-11-09:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261109T110000Z
@@ -1605,8 +1710,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-11-09:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261109T120000Z
@@ -1618,9 +1723,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-11-10:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-11-10:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261110T110000Z
@@ -1630,13 +1735,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-11-10:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261110T130000Z
@@ -1648,10 +1758,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-11-11:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-11-11:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261111T070000Z
@@ -1662,12 +1772,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-11-11:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261111T130000Z
@@ -1680,8 +1795,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-11-14:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261114T130000Z
@@ -1696,8 +1811,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-11-15:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261115T110000Z
@@ -1715,19 +1830,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-11-15:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261115T130000Z
@@ -1740,8 +1858,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-11-16:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261116T090000Z
@@ -1754,8 +1872,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-11-16:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261116T110000Z
@@ -1768,8 +1886,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-11-16:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261116T120000Z
@@ -1781,9 +1899,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-11-17:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-11-17:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261117T110000Z
@@ -1793,13 +1911,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-11-17:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261117T130000Z
@@ -1811,10 +1934,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-11-18:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w1:2026-11-18:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261118T070000Z
@@ -1825,12 +1948,17 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: WED_2026_11_25_SUPERSEDED_BY_SPLIT_TRACK - Windowed to end 202
+ 6-11-24 because Wed 2026-11-25 replaces the normal weekly lab with the dep
+ artment's split-track practical-work + suspension-test schedule (dated eve
+ nts ...-practical-work-2026-11-25 and ...-suspension-exam-2026-11-25). No 
+ cancel exception\, no remnant — same validity-window pattern as Organic 
+ I / Phytochemistry.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-11-18:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-phytochemistry-i-practical-w1:2026-11-18:2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:94381332
 STATUS:CONFIRMED
 DTSTART:20261118T090000Z
@@ -1841,12 +1969,20 @@ CATEGORIES:02-06-06304
 DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
  Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
  ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+ nd = B. Mid-term week is skipped and does not count in the pattern.\nRevie
+ w: WED_2026_11_25_AND_2026_12_02_SUPERSEDED_BY_EXAMS - Windowed to end 202
+ 6-11-24 so the rotation does not emit on Wed 2026-11-25 (A-half practical 
+ exam)\; the second fragment resumes 2026-12-03 so Wed 2026-12-02 (B-half p
+ ractical exam) is also excluded. Rotation phase is semester-week-derived (
+ startWeek/excludeBlackouts index calendar teaching weeks\, not event-local
+  weeks)\, so the validity gap gates emission without inverting A/B on the 
+ remaining Wednesdays. The exam events carry the A/B-by-date explicitly (25
+ /11=A\, 2/12=B).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-quiz-1:2026-11-18:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:54577001
 STATUS:CONFIRMED
 DTSTART:20261118T120000Z
@@ -1861,8 +1997,8 @@ DESCRIPTION:Title: Drug Design (Quiz 1)\nType: examination\nCourse: 02-06-0
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-11-18:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261118T130000Z
@@ -1876,8 +2012,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-lecture-late-wed:2026-11-18:2:B:17:0
  0
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:36029222
 STATUS:CONFIRMED
 DTSTART:20261118T150000Z
@@ -1907,8 +2043,8 @@ DESCRIPTION:Title: Drug Information\nType: lecture\nCourse: 02-06-09305\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-11-21:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261121T130000Z
@@ -1924,9 +2060,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-y3-basic-pharma-22nov-both-halves-notice:2026-11-22:2:B:
  allday
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:57333484
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:4806895
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
@@ -1934,8 +2070,7 @@ SUMMARY:Basic Pharmacology — Sun 22/11 attendance notice: both A & B halv
  es attend\; A → Wet Lab 7F New\, B → Lecture Hall 6F New. (No clock ti
  me in the notice\; the standing weekly already marks all Y3 groups busy 09
  :00–14:50 on 22/11\, so this is recorded all-day to add the room split w
- ithout inventing a time or colliding with the Drug Information w10 tutoria
- l.)
+ ithout inventing a time.)
 CATEGORIES:02-06-02305
 DESCRIPTION:Title: Basic Pharmacology — 22/11 section: both A & B halves 
  attend (split rooms)\nType: practical\nCourse: 02-06-02305\nGroup: 2\nSubd
@@ -1948,42 +2083,39 @@ DESCRIPTION:Title: Basic Pharmacology — 22/11 section: both A & B halves
   - The notice states no clock time. The standing weekly (pharmd-s5-basic-p
  harmacology-practical\, every-week-all-groups) already marks every Y3 grou
  p busy across 09:00–14:50 on 22/11\, so a timed override would add no bu
- sy correctness and would BORROW the weekly bands — placing the B-half at
-  the same time as the Drug Information w10 Group-B tutorial (e.g. Group 1-
- B 11:00–12:50 in both) and manufacturing a phantom cross-course clash. T
- herefore encoded allDay=true: compare.js busy math ignores all-day events 
- (timedEventsOnDate filters !allDay)\, so no false busy/free\, no polluted 
- common-free-windows\, no DI collision\, while the room split and both-halv
- es attendance remain visible in the all-day strip.\nReview: SESSION_GROUP_
- REQUIRED_BY_VALIDATOR - CI fix: the validator asserts every session carrie
- s a group. The first draft used a single session with group:null (the all-
- day banner needs no per-group timing)\, which failed with 'session missing
-  group'. The notice genuinely applies to every Y3 practical group's both h
- alves\, so it now carries three group-tagged sessions (1\, 2\, 3) with sub
- division omitted (⇒ both A and B) and start/end null under allDay=true. 
- The engine builds the all-day occurrence from the event date and uses the 
- session rows only for group/subdivision filtering\, so the null times are 
- never read as intervals — same convention as the timed both-halves DI w1
- 1 event\, minus the times\, plus allDay.\nReview: BP_WEEKLY_NO_SUBDIVISION
-  - The standing weekly encodes Basic Pharmacology with no A/B subdivisions
- \, yet this notice speaks of A and B halves at two rooms. The A/B structur
- e (and which numbered groups' halves are A vs B) is not resolvable from an
- y supplied source\; the notice's room split is recorded here as metadata\,
-  not as a resolved per-subdivision timed schedule.\nReview: SEMANTICS_A_B_
- AS_COURSE_HALVES - No seat ranges or practical-group numbers are printed (
- unlike the ChemSketch/Organic batch sheets)\, so 'group A and B' is read a
- s the course-wide A/B halves applying to every Y3 practical group\; the ev
- ent is unfiltered within the semester-5 (Y3) dataset\, so its blast radius
-  is Y3 only.\nReview: COURSE_CODE_FROM_GROUP_TITLE - Course id 02-06-02305
-  parsed from the WhatsApp group title 'Basic Pharmacology-02-06-02305-F_26
- '\; the -F_26 suffix is treated as a section/branch tag\, not part of the 
- code. Verified present in courses.json (no course append needed).
+ sy correctness and would assert a time the source does not give. Therefore
+  encoded allDay=true: compare.js busy math ignores all-day events (timedEv
+ entsOnDate filters !allDay)\, so no false busy/free and no polluted common
+ -free-windows\, while the room split and both-halves attendance remain vis
+ ible in the all-day strip. (Earlier rationale cited a collision with the D
+ I w10 tutorial\; that was based on the now-retracted DI_VS_BP misread — 
+ DI tutorials are staggered vs BP\, so there is no collision to avoid. The 
+ all-day choice stands on the no-clock-time + weekly-already-covers-busy gr
+ ounds alone.)\nReview: SESSION_GROUP_REQUIRED_BY_VALIDATOR - CI fix: the v
+ alidator asserts every session carries a group. The notice uses three grou
+ p-tagged all-day sessions (1\, 2\, 3) with subdivision omitted (both halve
+ s) and null start/end under allDay=true\; the engine reads the all-day occ
+ urrence from the event date and uses the session rows only for filtering\,
+  so no timed interval is asserted.\nReview: BP_WEEKLY_NO_SUBDIVISION - The
+  standing weekly encodes Basic Pharmacology with no A/B subdivisions\, yet
+  this notice speaks of A and B halves at two rooms. The A/B structure (and
+  which numbered groups' halves are A vs B) is not resolvable from any supp
+ lied source\; the notice's room split is recorded here as metadata\, not a
+ s a resolved per-subdivision timed schedule.\nReview: SEMANTICS_A_B_AS_COU
+ RSE_HALVES - No seat ranges or practical-group numbers are printed (unlike
+  the ChemSketch/Organic batch sheets)\, so 'group A and B' is read as the 
+ course-wide A/B halves applying to every Y3 practical group\; the event is
+  unfiltered within the semester-5 (Y3) dataset\, so its blast radius is Y3
+  only.\nReview: COURSE_CODE_FROM_GROUP_TITLE - Course id 02-06-02305 parse
+ d from the WhatsApp group title 'Basic Pharmacology-02-06-02305-F_26'\; th
+ e -F_26 suffix is treated as a section/branch tag\, not part of the code. 
+ Verified present in courses.json (no course append needed).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-tutorial-w10-b-2026-11-22:2026-11-22
  :2:B:09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10601454
 STATUS:CONFIRMED
 DTSTART:20261122T070000Z
@@ -2000,8 +2132,8 @@ DESCRIPTION:Title: Drug Information Tutorial (B) - Lexicomp & PubMed\nType:
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-11-22:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261122T110000Z
@@ -2019,19 +2151,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-11-22:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261122T130000Z
@@ -2044,8 +2179,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-11-23:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261123T090000Z
@@ -2058,8 +2193,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-11-23:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261123T110000Z
@@ -2072,8 +2207,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-11-23:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261123T120000Z
@@ -2085,9 +2220,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-11-24:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-11-24:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261124T110000Z
@@ -2097,13 +2232,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-11-24:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261124T130000Z
@@ -2115,26 +2255,62 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-11-25:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:66094594
+UID:college:pharmd-s5-pharmaceutical-microbiology-suspension-exam-2026-11-2
+ 5:2026-11-25:2:B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:69085782
 STATUS:CONFIRMED
 DTSTART:20261125T070000Z
-DTEND:20261125T085000Z
-SUMMARY:PN 8 Pharmaceutical Microbiology
-LOCATION:New Building\, Floor 8
+DTEND:20261125T080000Z
+SUMMARY:Pharmaceutical Microbiology — Suspension test exam (Wed 25/11)
+LOCATION:New Building\, Floor 8\, Room Lecture Hall
 CATEGORIES:02-06-04302
-DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
- -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
- tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+DESCRIPTION:Title: Pharmaceutical Microbiology — Suspension test exam\nTy
+ pe: examination\nCourse: 02-06-04302\nGroup: 2\nSubdivision: B\nReview: SP
+ LIT_TRACK_BOTH_HALVES_2026_11_25 - Exam column of the same 2026-11-25 noti
+ ce (Lecture Hall\, 8th floor). Mapping verbatim\; note it is the complemen
+ t of the practical column (e.g. 2A practical 09-10 / 2A exam 10-11)\, so e
+ ach half swaps lab and hall hourly.\nReview: BUILDING_INFERRED_FROM_FLOOR 
+ - Notice prints 'Lecture Hall- 8th floor' without a building. Floor 8 matc
+ hes the standing New-Building microbiology practical (New 8)\; no Old-Buil
+ ding 8th floor appears anywhere in the dataset\, so building is inferred '
+ new' and flagged\, not asserted. Confirm with department.
+END:VEVENT
+BEGIN:VEVENT
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-work-2026-11-25
+ :2026-11-25:2:B:10:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:65481426
+STATUS:CONFIRMED
+DTSTART:20261125T080000Z
+DTEND:20261125T090000Z
+SUMMARY:PN 8 Pharmaceutical Microbiology — Practical work (Wed 25/11)
+LOCATION:New Building\, Floor 8\, Room Microbiology Lab
+CATEGORIES:02-06-04302
+DESCRIPTION:Title: Pharmaceutical Microbiology — Practical work (split tr
+ ack)\nType: practical\nCourse: 02-06-04302\nGroup: 2\nSubdivision: B\nRevi
+ ew: SPLIT_TRACK_BOTH_HALVES_2026_11_25 - Department notice (Pharm. Microbi
+ ology & Antimicrobials 02-06-04302 | F_26): on Wed 2026-11-25 BOTH Group A
+  and Group B carry out practical work and take the suspension test. This e
+ vent is the practical-work column (Microbiology lab\, 8th floor). Times an
+ d group/subdivision mapping taken verbatim from the notice table.\nReview:
+  SUPERSEDES_WEEKLY_THIS_DATE - Replaces the standing weekly PN 8 practical
+  on 2026-11-25 (the weekly is windowed to skip that date). Different struc
+ ture: 1-hour staggered slots by subdivision instead of the weekly 1h50 per
+ -group bands.\nReview: CLEAN_ADJACENCY_WITH_PHYTOCHEM_EXAM - CORRECTION (2
+ 026-11-24): an earlier note here called this a possible cross-course overl
+ ap 'consistent with the DI_VS_BP doctrine'. The DI_VS_BP premise was a mis
+ read (removed) and\, now that the Phytochemistry 2026-11-25 A-half practic
+ al exam is encoded\, the per-student math shows the Micro split-track and 
+ the Phytochem exam are SEQUENCED without overlap (e.g. 2A: micro lab 9-10\
+ , micro hall 10-11\, phytochem 11-12). No clash\; no patch needed.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-11-25:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261125T130000Z
@@ -2147,8 +2323,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-11-28:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261128T130000Z
@@ -2162,28 +2338,43 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
  lls is every week for every group.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-drug-information-tutorial-w11-ab-2026-11-29:2026-11-2
- 9:2:B:09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:65304179
+UID:college:pharmd-s5-drug-information-revision-2026-11-29:2026-11-29:2:B:1
+ 0:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:58557145
 STATUS:CONFIRMED
-DTSTART:20261129T070000Z
-DTEND:20261129T085000Z
-SUMMARY:PN 0 Drug Information (A & B)
+DTSTART:20261129T080000Z
+DTEND:20261129T090000Z
+SUMMARY:PN 0 Drug Information — Revision (Sun 29/11)
 LOCATION:New Building\, Floor 0\, Room Computer Hall
 CATEGORIES:02-06-09305
-DESCRIPTION:Title: Drug Information Tutorial (A & B) - Request Form Trainin
- g + PubMed\nType: practical\nCourse: 02-06-09305\nGroup: 2\nSubdivision: B
- \nDrug information request form training on cases plus PubMed revision. Gr
- oup A and Group B.\nReview: EXPLICIT_DATE_FROM_DEPARTMENT_PDF - Week 11 is
-  listed for both Group A and Group B in the provisional Drug Information t
- utorials schedule.
+DESCRIPTION:Title: Drug Information — Revision Section (final practical e
+ xam practice\, both A & B)\nType: practical\nCourse: 02-06-09305\nGroup: 2
+ \nSubdivision: B\nRevision section resembling the final practical exam\; 3
+ 0 minutes per student\, then graded. Study all previous sections. Pubmed s
+ teps video uploaded for those who struggled with PubMed. Replaces the week
+ -11 tutorial slot on this date.\nReview: REPLACES_W11_TUTORIAL - Departmen
+ t post (DI-02-06-09305-F_26\, Nov 24): the next Sunday section (2026-11-29
+ ) is a revision section for both A & B\, replacing the previously-committe
+ d week-11 'Request Form Training + PubMed' tutorial on this date. New stru
+ cture: 1-hour staggered slots by subdivision (2A 9-10\, 2B 10-11\, 1A 11-1
+ 2\, 1B 12-1\, 3A 1-2\, 3B 2-3) instead of the old whole-group 1h50 bands.\
+ nReview: EXAM_LIKE_PRACTICE_30MIN_GRADED - Revision resembles the final pr
+ actical exam\; each student gets 30 minutes then is graded. Pubmed steps v
+ ideo uploaded. Times/sequence taken verbatim from the notice table.\nRevie
+ w: LOCATION_INFERRED_COMPUTER_HALL - The revision post does not print a ro
+ om\; Computer Hall (New 0) is inherited from all other DI practical-sectio
+ n sessions and flagged\, not asserted.\nReview: NO_BP_OVERLAP - Staggered 
+ against the BP weekly per group (e.g. 1A revision 11-12 vs BP g1 09-10:50)
+ \; no student double-booked. See DI_TUTORIALS_STAGGERED_NO_OVERLAP on the 
+ BP weekly. The fact that this is a live in-person graded session also conf
+ irms DI tutorials remain in-person (only DI lectures went recorded).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-11-29:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261129T110000Z
@@ -2201,19 +2392,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-11-29:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261129T130000Z
@@ -2226,8 +2420,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-11-30:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261130T090000Z
@@ -2240,8 +2434,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-11-30:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261130T110000Z
@@ -2254,8 +2448,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-11-30:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261130T120000Z
@@ -2267,9 +2461,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-12-01:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w1:2026-12-01:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261201T110000Z
@@ -2279,13 +2473,18 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: TUE_2026
+ _12_08_SUPERSEDED_BY_EXAM - Windowed to end 2026-12-07 so the weekly pract
+ ical does not emit on Tue 2026-12-08\, which is the theo-practical exam da
+ y (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-20
+ 26-12-08). Resumes 2026-12-09. Plain weekly\, so the window is the same sa
+ fe pattern as Organic I / Micro.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-12-01:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261201T130000Z
@@ -2297,42 +2496,88 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-12-02:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:66094594
+UID:college:pharmd-s5-pharmaceutical-microbiology-cup-plate-exam-2026-12-02
+ :2026-12-02:2:B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:70175035
 STATUS:CONFIRMED
 DTSTART:20261202T070000Z
-DTEND:20261202T085000Z
-SUMMARY:PN 8 Pharmaceutical Microbiology
-LOCATION:New Building\, Floor 8
+DTEND:20261202T080000Z
+SUMMARY:Pharmaceutical Microbiology — Cup plate exam (Wed 2/12)
+LOCATION:New Building\, Floor 8\, Room Lecture Hall
 CATEGORIES:02-06-04302
-DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
- -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
- tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+DESCRIPTION:Title: Pharmaceutical Microbiology — Cup plate exam (Section 
+ 10)\nType: examination\nCourse: 02-06-04302\nGroup: 2\nSubdivision: B\nRev
+ iew: SECTION10_SPLIT_TRACK_BOTH_HALVES - Cup-plate column of the same 2026
+ -12-02 announcement (Lecture Hall\, 8th floor). Complement of the practica
+ l column (2B cup-plate 9-10 / 2B practical 10-11\, etc.). Exam prep per no
+ tice: solve a cup plate problem with every calculation step + graph in ful
+ l detail\; draw a fully labelled cup plate sketch.\nReview: BUILDING_INFER
+ RED_FROM_FLOOR - Notice prints 'Lecture Hall- 8th floor' without a buildin
+ g\; floor 8 matches the New-Building microbiology lab (no Old-8 exists in 
+ the dataset)\, so building inferred 'new' and flagged. Same inference as t
+ he 2026-11-25 suspension-exam hall.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-12-02:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:94381332
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-exam-2026-12-02
+ :2026-12-02:2:B:10:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:93431384
+STATUS:CONFIRMED
+DTSTART:20261202T080000Z
+DTEND:20261202T090000Z
+SUMMARY:PN 8 Pharmaceutical Microbiology — Practical exam (Wed 2/12)
+LOCATION:New Building\, Floor 8\, Room Microbiology Lab
+CATEGORIES:02-06-04302
+DESCRIPTION:Title: Pharmaceutical Microbiology — Practical exam (Section 
+ 10 split track)\nType: practical\nCourse: 02-06-04302\nGroup: 2\nSubdivisi
+ on: B\nReview: SECTION10_SPLIT_TRACK_BOTH_HALVES - Department announcement
+  (02-06-04302 | F_26\, Nov 29\, 'Section 10: Cup plate exam + practical ex
+ am'): Wed 2026-12-02 both A & B carry out the practical exam AND the cup p
+ late exam. This event is the practical-exam column (Microbiology lab\, 8th
+  floor). Mapping verbatim\; identical hour/subdivision layout to the 2026-
+ 11-25 split track.\nReview: SUPERSEDES_WEEKLY_THIS_DATE - Replaces the sta
+ nding weekly PN 8 practical on 2026-12-02 (weekly windowed: w1 ends 24/11\
+ , w2 resumes 3/12\, so 25/11 and 2/12 both excluded).\nReview: CLEAN_ADJAC
+ ENCY_WITH_PHYTOCHEM_EXAM - On 2026-12-02 the Micro practical-exam and the 
+ Phytochemistry I B-half exam are sequenced per student without overlap (e.
+ g. 2B: cup-plate 9-10\, practical-exam 10-11\, phytochem 11-12). No cross-
+ course clash.
+END:VEVENT
+BEGIN:VEVENT
+UID:college:pharmd-s5-phytochemistry-i-practical-exam-2026-12-02:2026-12-02
+ :2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:13285141
 STATUS:CONFIRMED
 DTSTART:20261202T090000Z
-DTEND:20261202T105000Z
-SUMMARY:PN 5 Phytochemistry I
-LOCATION:New Building\, Floor 5
+DTEND:20261202T100000Z
+SUMMARY:Phytochemistry I — Practical exam (bitter almond oil assay)\, B h
+ alves (Wed 2/12)
+LOCATION:New Building\, Floor 5\, Room Phytochemistry Lab
 CATEGORIES:02-06-06304
-DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
- Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
- ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+DESCRIPTION:Title: Phytochemistry I — Practical exam (volatile oils: bitt
+ er almond oil assay)\, B halves\nType: examination\nCourse: 02-06-06304\nG
+ roup: 2\nSubdivision: B\nReview: PRACTICAL_EXAM_BITTER_ALMOND_OIL - B-half
+  date of the same Phytochemistry I practical-exam sheet: 3B 9:30-10:30\, 2
+ B 11-12\, 1B 1-2\, at 5th floor phytochemistry lab\, New Building. Times v
+ erbatim.\nReview: SUPERSEDES_ROTATION_THIS_DATE - Replaces the weekly Phyt
+ ochem rotation on 2026-12-02 (rotation windowed off that date).\nReview: E
+ XTERNAL_SEATS_ADVISORY - Per-half '+' seat roster of cross-year/external s
+ tudents (2015 / 1915 / 2315 / 2615 / 2215 / 2115 prefixes) recorded as adv
+ isory\; encoded at group+subdivision granularity\, not promoted to 2415 su
+ bdivisions.\nReview: CLEAN_ADJACENCY_WITH_MICRO - On 2026-12-02 the Phytoc
+ hem B-exam and the Micro Section-10 split-track are sequenced per student 
+ without overlap (e.g. 2B: cup-plate 9-10\, practical-exam 10-11\, phytoche
+ m 11-12). No cross-course clash.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-12-02:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261202T130000Z
@@ -2345,8 +2590,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-12-05:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261205T130000Z
@@ -2361,8 +2606,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: pract
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-12-06:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261206T110000Z
@@ -2380,19 +2625,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-12-06:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261206T130000Z
@@ -2405,8 +2653,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-12-07:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261207T090000Z
@@ -2419,8 +2667,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-12-07:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261207T110000Z
@@ -2433,8 +2681,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-12-07:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261207T120000Z
@@ -2446,25 +2694,43 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-12-08:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
-SEQUENCE:62545569
+UID:college:pharmd-s5-pharmaceutics-iii-theo-practical-exam-2026-12-08:2026
+ -12-08:2:B:allday
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
+SEQUENCE:69591092
 STATUS:CONFIRMED
-DTSTART:20261208T110000Z
-DTEND:20261208T125000Z
-SUMMARY:PN 3 Pharmaceutics III
-LOCATION:New Building\, Floor 3
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Pharmaceutics III — Theo-practical exam (Tue 8/12\, New Building 
+ lab). Per-student assigned times are in the unattached 'Exam distribution-
+ ceutics 3.pdf'\; higher-level students attend 11 am New Building lab. Stri
+ ct: attend only your assigned time\, no redo. Bring calculators.
+LOCATION:New Building
 CATEGORIES:02-06-01304
-DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
- nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+DESCRIPTION:Title: Pharmaceutics III — Theo-practical exam (all students)
+ \nType: examination\nCourse: 02-06-01304\nGroup: 2\nSubdivision: B\nAll-da
+ y\nReview: THEO_PRACTICAL_EXAM_ALL_STUDENTS - Department announcement (Pha
+ rmaceutics III 02-06-01304-F_26\, Nov 28): theo-practical exam Tue 2026-12
+ -08 for all students\; bring calculators\; strictly assigned times\, no ch
+ ance for exam redo.\nReview: PER_STUDENT_TIMES_IN_UNATTACHED_PDF - The det
+ ailed per-student time/room distribution is in 'Exam distribution-ceutics 
+ 3.pdf' which was NOT supplied\, so no per-group hour blocks can be encoded
+ \; recorded as an all-day notice (compare.js busy math ignores all-day eve
+ nts\, so no false busy/free) with building 'new' from the notice. Paste th
+ e PDF to convert to timed per-group blocks (and re-evaluate the weekly win
+ dow).\nReview: HIGHER_LEVELS_11AM_NEW_LAB - Notice: students from higher l
+ evels attend 11 am in the New Building lab. Advisory only\; no Y4/Y5 event
+ s created (no distribution supplied).\nReview: WEEKLY_PRACTICAL_WINDOWED_O
+ FF_THIS_DATE - The standing Tuesday Pharmaceutics III practical is windowe
+ d (frag1 ends 2026-12-07\, frag2 resumes 2026-12-09) so it does not falsel
+ y show practical bands busy on the 2026-12-08 exam day.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-12-08:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261208T130000Z
@@ -2476,10 +2742,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-12-09:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w2:2026-12-09:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261209T070000Z
@@ -2490,12 +2756,16 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: RESUMED_AFTER_BOTH_SPLIT_TRACK_DATES - Resumes 2026-12-03 afte
+ r BOTH split-track dated dates: 2026-11-25 (practical work + suspension te
+ st) and 2026-12-02 (Section 10 practical exam + cup plate exam). The gap 2
+ 026-11-25..2026-12-02 contains exactly those two Wednesdays\, both exclude
+ d\; no middle fragment needed.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-12-09:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261209T130000Z
@@ -2508,8 +2778,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-revision:2026-12-12
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:41263687
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261212
@@ -2524,8 +2794,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: REVISION_PLACEMENT_AMBIGU
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-practical:2026-12-12:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:63739049
 STATUS:CONFIRMED
 DTSTART:20261212T130000Z
@@ -2541,8 +2811,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-information-final-practical-exam-b:2026-12-13:2:
  B:allday
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:57921390
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261213
@@ -2558,8 +2828,8 @@ DESCRIPTION:Type: examination\nCourse: 02-06-09305\nGroup: 2\nSubdivision:
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-practical:2026-12-13:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:70046845
 STATUS:CONFIRMED
 DTSTART:20261213T110000Z
@@ -2577,19 +2847,22 @@ DESCRIPTION:Title: Basic Pharmacology\nType: practical\nCourse: 02-06-02305
  groups. The finer A/B alternation and its calendar weeks are not in any su
  pplied source\, so the weekly stands as the coarse published truth for non
  -22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-
- both-halves-notice.\nReview: DI_VS_BP_WEEKLY_BAND_OVERLAP - On every Drug 
- Information tutorial Sunday the tutorial band for a numbered group coincid
- es with that group's standing BP weekly band (e.g. Group 1 is 11:00-12:50 
- in both the DI tutorial and this weekly on 27/9\, 22/11\, etc.)\, producin
- g a cross-course overlap the engine reports. If the tutorial is meant to R
- EPLACE the BP weekly that week\, a cancel exception or a validity window o
- n this weekly is required — confirm with the department. Not silently pa
- tched here.
+ both-halves-notice.\nReview: DI_TUTORIALS_STAGGERED_NO_OVERLAP - CORRECTIO
+ N (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BA
+ ND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tu
+ torial bands are deliberately staggered against this BP weekly so that\, p
+ er numbered group\, the DI hour differs from the BP hour (BP: g1 09-10:50\
+ , g3 11-12:50\, g2 13-14:50\; DI tutorial: g2 09-10:50\, g1 11-12:50\, g3 
+ 13-14:50). A student belongs to one group\, so no student is double-booked
+ \; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel 
+ exception or window is needed between DI tutorials and the BP weekly. The 
+ 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1
+  09-10:50\, etc.) and likewise does not overlap BP.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-basic-pharmacology-lecture:2026-12-13:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:47456678
 STATUS:CONFIRMED
 DTSTART:20261213T130000Z
@@ -2602,8 +2875,8 @@ DESCRIPTION:Title: Basic Pharmacology\nType: lecture\nCourse: 02-06-02305\n
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutics-iii-lecture:2026-12-14:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:84400867
 STATUS:CONFIRMED
 DTSTART:20261214T090000Z
@@ -2616,8 +2889,8 @@ DESCRIPTION:Title: Pharmaceutics III\nType: lecture\nCourse: 02-06-01304\nG
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-scientific-writing-lecture:2026-12-14:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:17369209
 STATUS:CONFIRMED
 DTSTART:20261214T110000Z
@@ -2630,8 +2903,8 @@ DESCRIPTION:Title: Scientific Writing and Communication skills\nType: lectu
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-drug-design-lecture:2026-12-14:2:B:14:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:46627651
 STATUS:CONFIRMED
 DTSTART:20261214T120000Z
@@ -2643,9 +2916,9 @@ DESCRIPTION:Title: Drug Design\nType: lecture\nCourse: 02-06-05305\nGroup:
  2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutics-iii-practical:2026-12-15:2:B:13:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutics-iii-practical-w2:2026-12-15:2:B:13:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:62545569
 STATUS:CONFIRMED
 DTSTART:20261215T110000Z
@@ -2655,13 +2928,15 @@ LOCATION:New Building\, Floor 3
 CATEGORIES:02-06-01304
 DESCRIPTION:Title: Pharmaceutics III\nType: practical\nCourse: 02-06-01304\
  nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Department inpu
- t: PN 3 Pharmaceutics III is every week for every group.
+ t: PN 3 Pharmaceutics III is every week for every group.\nReview: RESUMED_
+ AFTER_2026_12_08_EXAM - Standing weekly resumes 2026-12-09 after the 2026-
+ 12-08 theo-practical exam date.
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-pharmaceutical-microbiology-lecture:2026-12-15:2:B:15
  :00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:7343864
 STATUS:CONFIRMED
 DTSTART:20261215T130000Z
@@ -2673,10 +2948,10 @@ DESCRIPTION:Title: Pharmaceutical Microbiology\nType: lecture\nCourse: 02-0
  6-04302\nGroup: 2\nSubdivision: B
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-pharmaceutical-microbiology-practical:2026-12-16:2:B:
- 09:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-pharmaceutical-microbiology-practical-w2:2026-12-16:2
+ :B:09:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:66094594
 STATUS:CONFIRMED
 DTSTART:20261216T070000Z
@@ -2687,12 +2962,16 @@ CATEGORIES:02-06-04302
 DESCRIPTION:Title: Pharmaceutical Microbiology\nType: practical\nCourse: 02
  -06-04302\nGroup: 2\nSubdivision: B\nReview: EVERY_WEEK_ALL_GROUPS - Depar
  tment input: PN 8 Pharmaceutical Microbiology is every week for every grou
- p.
+ p.\nReview: RESUMED_AFTER_BOTH_SPLIT_TRACK_DATES - Resumes 2026-12-03 afte
+ r BOTH split-track dated dates: 2026-11-25 (practical work + suspension te
+ st) and 2026-12-02 (Section 10 practical exam + cup plate exam). The gap 2
+ 026-11-25..2026-12-02 contains exactly those two Wednesdays\, both exclude
+ d\; no middle fragment needed.
 END:VEVENT
 BEGIN:VEVENT
-UID:college:pharmd-s5-phytochemistry-i-practical:2026-12-16:2:B:11:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+UID:college:pharmd-s5-phytochemistry-i-practical-w2:2026-12-16:2:B:11:00
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:94381332
 STATUS:CONFIRMED
 DTSTART:20261216T090000Z
@@ -2703,12 +2982,16 @@ CATEGORIES:02-06-06304
 DESCRIPTION:Title: Phytochemistry I\nType: practical\nCourse: 02-06-06304\n
  Group: 2\nSubdivision: B\nReview: ALTERNATING_A_B_PATTERN - Department inp
  ut: PN 5 Phytochemistry I alternates weeks. First teaching week = A\, seco
- nd = B. Mid-term week is skipped and does not count in the pattern.
+ nd = B. Mid-term week is skipped and does not count in the pattern.\nRevie
+ w: RESUMED_AFTER_EXAM_GAP - Resumes 2026-12-03 after the 2026-11-25 / 2026
+ -12-02 practical-exam dates (dated examination events). Phase continues th
+ e global semester-week alternation: 9/12 = A-halves\, 16/12 = B-halves\, c
+ onsistent with 25/11=A / 2/12=B. VERIFY on reload (see response).
 END:VEVENT
 BEGIN:VEVENT
 UID:college:pharmd-s5-phytochemistry-i-lecture:2026-12-16:2:B:15:00
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:10020357
 STATUS:CONFIRMED
 DTSTART:20261216T130000Z
@@ -2721,8 +3004,8 @@ DESCRIPTION:Title: Phytochemistry I\nType: lecture\nCourse: 02-06-06304\nGr
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-end-of-classes:2026-12-17
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:33286104
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261217
@@ -2733,8 +3016,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-last-day-withdrawal:2026-12-17
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:76656349
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261217
@@ -2745,8 +3028,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: CALENDAR_DATES_APPROXIMAT
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-final-exam-window:2026-12-26
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:55804048
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20261226
@@ -2761,8 +3044,8 @@ DESCRIPTION:Type: college-event\nAll-day\nFinal examination period (Weeks 1
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-exam-results:2027-01-23
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:56841104
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20270123
@@ -2776,8 +3059,8 @@ DESCRIPTION:Type: college-event\nAll-day\nReview: RESULTS_VACATION_TENSION
 END:VEVENT
 BEGIN:VEVENT
 UID:college:fall-2026-midyear-vacation-start:2027-01-23
-DTSTAMP:20261127T160515Z
-LAST-MODIFIED:20261127T160515Z
+DTSTAMP:20261201T201702Z
+LAST-MODIFIED:20261201T201702Z
 SEQUENCE:68750966
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20270123
