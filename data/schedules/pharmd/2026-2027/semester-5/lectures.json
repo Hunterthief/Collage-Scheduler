@@ -53,19 +53,23 @@
       "validUntil": null
     },
     {
-      "id": "pharmd-s5-scientific-writing-lecture",
-      "courseId": "02-06-09304",
-      "type": "lecture",
-      "day": "Monday",
-      "start": "13:00",
-      "end": "13:55",
-      "groups": [1, 2, 3],
-      "location": { "building": "old", "floor": 5, "room": "Upper Lecture Hall" },
-      "shorthand": "LO 5 Scientific Writing and Communication skills",
-      "displayCode": "LO 5 Scientific Writing and Communication skills",
-      "validFrom": null,
-      "validUntil": null
-    },
+  "id": "pharmd-s5-scientific-writing-lecture",
+  "courseId": "02-06-09304",
+  "type": "lecture",
+  "day": "Monday",
+  "start": "13:00",
+  "end": "13:55",
+  "groups": [1, 2, 3],
+  "location": { "building": "old", "floor": 5, "room": "Upper Lecture Hall" },
+  "shorthand": "LO 5 Scientific Writing and Communication skills",
+  "displayCode": "LO 5 Scientific Writing and Communication skills",
+  "validFrom": null,
+  "validUntil": "2026-12-07",
+  "sourceReview": [
+    { "code": "FINAL_IN_PERSON_LECTURE_2026_12_07", "detail": "Department instruction: the final Scientific Writing and Communication skills (02-06-09304) LECTURE is Mon 2026-12-07. Recurring Monday lecture windowed with validUntil=2026-12-07; last live occurrence Mon 7/12, the later Monday (Mon 2026-12-14, within term end 2026-12-17) suppressed. No cancel exception, no remnant — same validity-window pattern as the DI/Phytochem/Micro/Pharmaceutics windows. Weekday verified against the notices' own anchors (Wed 2/12 and Tue 8/12 => Mon 7/12)." },
+    { "code": "POST_DEC_07_MODE_UNSTATED", "detail": "Instruction names the final lecture date but not what follows (recorded/asynchronous vs simply no further sessions). Either way the seat-time effect is identical (nothing after 7/12), so no all-day 'now recorded' banner is added unprompted. SCOPE: lecture only — the Saturday Scientific Writing PRACTICAL (New 6) is untouched." }
+  ]
+},
     {
       "id": "pharmd-s5-drug-design-lecture",
       "courseId": "02-06-05305",
