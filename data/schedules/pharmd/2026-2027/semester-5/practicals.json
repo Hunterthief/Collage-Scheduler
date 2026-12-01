@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "pharmd-s5-basic-pharmacology-practical",
+      "id": "pharmd-s5-basic-pharmacology-practical-w1",
       "courseId": "02-06-02305",
       "type": "practical",
       "day": "Sunday",
@@ -33,11 +33,32 @@
       "shorthand": "PN 7 Basic Pharmacology",
       "displayCode": "PN 7 Basic Pharmacology",
       "validFrom": null,
+      "validUntil": "2026-11-21",
+      "sourceReview": [
+        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
+        { "code": "BP_ALTERNATION_UNCONFIRMED", "detail": "The 2026-11-22 attendance notice ('both group A and B will attend', split rooms A→Wet Lab 7F New / B→Lecture Hall 6F New) implies Basic Pharmacology has A/B halves that normally alternate, but this standing weekly encodes no subdivisions and is marked every-week-all-groups. The finer A/B alternation and its calendar weeks are not in any supplied source, so the weekly stands as the coarse published truth for non-22/11 Sundays. See the dated timed notice pharmd-y3-basic-pharma-22nov-both-halves." },
+        { "code": "DI_TUTORIALS_STAGGERED_NO_OVERLAP", "detail": "CORRECTION (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BAND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tutorial bands are deliberately staggered against this BP weekly so that, per numbered group, the DI hour differs from the BP hour (BP: g1 09-10:50, g3 11-12:50, g2 13-14:50; DI tutorial: g2 09-10:50, g1 11-12:50, g3 13-14:50). A student belongs to one group, so no student is double-booked. No cancel exception or window is needed between DI tutorials and the BP weekly. The 2026-11-29 DI revision and the 2026-12-06 / 2026-12-13 DI final exams follow the same stagger and likewise do not overlap BP." },
+        { "code": "WINDOWED_OFF_2026_11_22", "detail": "Ends 2026-11-21 because the 2026-11-22 both-halves notice is now a TIMED event at these exact bands (no all-day, per standing rule); the weekly is windowed off that Sunday so the notice does not double-book the same course. Resumes 2026-11-23 (fragment w2)." }
+      ]
+    },
+    {
+      "id": "pharmd-s5-basic-pharmacology-practical-w2",
+      "courseId": "02-06-02305",
+      "type": "practical",
+      "day": "Sunday",
+      "sessions": [
+        { "group": 1, "start": "09:00", "end": "10:50" },
+        { "group": 3, "start": "11:00", "end": "12:50" },
+        { "group": 2, "start": "13:00", "end": "14:50" }
+      ],
+      "location": { "building": "new", "floor": 7, "room": null },
+      "shorthand": "PN 7 Basic Pharmacology",
+      "displayCode": "PN 7 Basic Pharmacology",
+      "validFrom": "2026-11-23",
       "validUntil": null,
       "sourceReview": [
         { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "BP_ALTERNATION_UNCONFIRMED", "detail": "The 2026-11-22 attendance notice ('both group A and B will attend', split rooms A→Wet Lab 7F New / B→Lecture Hall 6F New) implies Basic Pharmacology has A/B halves that normally alternate, but this standing weekly encodes no subdivisions and is marked every-week-all-groups. The finer A/B alternation and its calendar weeks are not in any supplied source, so the weekly stands as the coarse published truth for non-22/11 Sundays. See the dated all-day notice pharmd-y3-basic-pharma-22nov-both-halves-notice." },
-        { "code": "DI_TUTORIALS_STAGGERED_NO_OVERLAP", "detail": "CORRECTION (2026-11-24): an earlier note on this event claimed a DI_VS_BP_WEEKLY_BAND_OVERLAP. That was a band-level misread and is removed. The DI Sunday tutorial bands are deliberately staggered against this BP weekly so that, per numbered group, the DI hour differs from the BP hour (BP: g1 09-10:50, g3 11-12:50, g2 13-14:50; DI tutorial: g2 09-10:50, g1 11-12:50, g3 13-14:50). A student belongs to one group, so no student is double-booked; the 11-12:50 band holds DI-g1 and BP-g3 (different cohorts). No cancel exception or window is needed between DI tutorials and the BP weekly. The 2026-11-29 DI revision section follows the same stagger (1A 11-12 vs BP g1 09-10:50, etc.) and likewise does not overlap BP." }
+        { "code": "RESUMED_AFTER_2026_11_22_NOTICE", "detail": "Resumes 2026-11-23 after the 2026-11-22 timed both-halves notice." }
       ]
     },
     {
@@ -250,7 +271,53 @@
         { "code": "REPLACES_W11_TUTORIAL", "detail": "Department post (DI-02-06-09305-F_26, Nov 24): the next Sunday section (2026-11-29) is a revision section for both A & B, replacing the previously-committed week-11 'Request Form Training + PubMed' tutorial on this date. New structure: 1-hour staggered slots by subdivision (2A 9-10, 2B 10-11, 1A 11-12, 1B 12-1, 3A 1-2, 3B 2-3) instead of the old whole-group 1h50 bands." },
         { "code": "EXAM_LIKE_PRACTICE_30MIN_GRADED", "detail": "Revision resembles the final practical exam; each student gets 30 minutes then is graded. Pubmed steps video uploaded. Times/sequence taken verbatim from the notice table." },
         { "code": "LOCATION_INFERRED_COMPUTER_HALL", "detail": "The revision post does not print a room; Computer Hall (New 0) is inherited from all other DI practical-section sessions and flagged, not asserted." },
-        { "code": "NO_BP_OVERLAP", "detail": "Staggered against the BP weekly per group (e.g. 1A revision 11-12 vs BP g1 09-10:50); no student double-booked. See DI_TUTORIALS_STAGGERED_NO_OVERLAP on the BP weekly. The fact that this is a live in-person graded session also confirms DI tutorials remain in-person (only DI lectures went recorded)." }
+        { "code": "NO_BP_OVERLAP", "detail": "Staggered against the BP weekly per group (e.g. 1A revision 11-12 vs BP g1 09-10:50); no student double-booked. The fact that this is a live in-person graded session also confirms DI tutorials remain in-person (only DI lectures went recorded)." }
+      ]
+    },
+    {
+      "id": "pharmd-s5-drug-information-final-practical-exam-a-2026-12-06",
+      "courseId": "02-06-09305",
+      "type": "examination",
+      "title": { "en": "Drug Information — Final Practical Exam (Group A)" },
+      "day": "Sunday",
+      "date": "2026-12-06",
+      "sessions": [
+        { "group": 2, "subdivision": "A", "start": "09:00", "end": "10:50" },
+        { "group": 1, "subdivision": "A", "start": "11:00", "end": "12:50" },
+        { "group": 3, "subdivision": "A", "start": "13:00", "end": "14:50" }
+      ],
+      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
+      "shorthand": "PN 0 Drug Information (Final Practical)",
+      "displayCode": "Drug Information — Final Practical Exam, Group A (Sun 6/12)",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceReview": [
+        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 12 = Final Practical Exam for Group A on 2026-12-06 (and week 13 = Group B on 2026-12-13). Previously flagged as 'listed but not materialized'; now encoded." },
+        { "code": "TIME_INHERITED_FROM_SECTION", "detail": "The content PDF gives the exam DATE and A/B half but NO clock time. Per the standing rule (exams with no time inherit the section's timing; never all-day), the bands are copied from the DI tutorial section (A-half pattern: g2 09-10:50, g1 11-12:50, g3 13-14:50, Computer Hall New 0). This is the real attended window, so it correctly blocks the grid (true busy, not fabricated). If the department later prints different per-group exam hours, override these bands." },
+        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly (DI-A g1 11-12:50 vs BP g1 09-10:50, etc.); no student double-booked, same as every DI tutorial Sunday." }
+      ]
+    },
+    {
+      "id": "pharmd-s5-drug-information-final-practical-exam-b-2026-12-13",
+      "courseId": "02-06-09305",
+      "type": "examination",
+      "title": { "en": "Drug Information — Final Practical Exam (Group B)" },
+      "day": "Sunday",
+      "date": "2026-12-13",
+      "sessions": [
+        { "group": 2, "subdivision": "B", "start": "09:00", "end": "10:50" },
+        { "group": 1, "subdivision": "B", "start": "11:00", "end": "12:50" },
+        { "group": 3, "subdivision": "B", "start": "13:00", "end": "14:50" }
+      ],
+      "location": { "building": "new", "floor": 0, "room": "Computer Hall" },
+      "shorthand": "PN 0 Drug Information (Final Practical)",
+      "displayCode": "Drug Information — Final Practical Exam, Group B (Sun 13/12)",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceReview": [
+        { "code": "FINAL_EXAM_FROM_CONTENT_PDF", "detail": "Department tutorial-content PDF lists week 13 = Final Practical Exam for Group B on 2026-12-13. Now encoded (was previously 'listed but not materialized')." },
+        { "code": "TIME_INHERITED_FROM_SECTION", "detail": "No clock time in the source; bands inherited from the DI tutorial section (B-half pattern: g2 09-10:50, g1 11-12:50, g3 13-14:50, Computer Hall New 0) per the standing rule. Within term end 2026-12-17. Override if the department prints different hours." },
+        { "code": "NO_BP_OVERLAP", "detail": "Staggered vs the BP weekly; no student double-booked." }
       ]
     },
     {
@@ -270,7 +337,7 @@
       "validUntil": "2026-12-07",
       "sourceReview": [
         { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 3 Pharmaceutics III is every week for every group." },
-        { "code": "TUE_2026_12_08_SUPERSEDED_BY_EXAM", "detail": "Windowed to end 2026-12-07 so the weekly practical does not emit on Tue 2026-12-08, which is the theo-practical exam day (dated all-day notice pharmd-s5-pharmaceutics-iii-theo-practical-exam-2026-12-08). Resumes 2026-12-09. Plain weekly, so the window is the same safe pattern as Organic I / Micro." }
+        { "code": "TUE_2026_12_08_SUPERSEDED_BY_EXAM", "detail": "Windowed to end 2026-12-07 so the weekly practical does not emit on Tue 2026-12-08, which is the theo-practical exam day (dated timed examination pharmd-s5-pharmaceutics-iii-theo-practical-exam-2026-12-08, now carrying the section's bands). Resumes 2026-12-09. Plain weekly, so the window is the same safe pattern as Organic I / Micro." }
       ]
     },
     {
@@ -487,9 +554,8 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "STRUCTURE_CONFIRMED_BY_REUPLOAD", "detail": "Re-uploaded wet lab PDF (2026-11) confirms: sections on Wednesday; 2-week cycle Week1=Group A / Week2=Group B; section→group→time→seat map section1→Group1 09:00-11:00 (2415001-2415038 A / 2415039-2415076 B), section3→Group3 11:00-13:00 (2415149-2415184 A / 2415185-End B), section2→Group2 13:00-15:00 (2415077-2415112 A / 2415114-2415148 B). This matches the sessions encoded below exactly." },
-        { "code": "DATE_UNCONFIRMED", "detail": "The PDF gives only relative Week 1 / Week 2 labels, no calendar anchor for the wet-lab block. Intentionally NOT materialized (day/date null) until the block's first calendar Wednesday is confirmed. The PDF was re-supplied 2026-11-24 with identical content and STILL no anchor." },
-        { "code": "WETLAB_BLOCK_START_UNCONFIRMED", "detail": "Naively anchoring Week 1 to the committed ChemSketch Wednesday 2026-09-30 would place wet-lab Group A 09:00-11:00 on the same course/day/group as the committed ChemSketch 30/9 Group A batches (09:00-10:00, 10:00-11:00) → same-course overlap. Whether wet lab shares ChemSketch Wednesdays or follows in a later block is not in any source, so the placeholder stays unanchored rather than risking false busy." },
+        { "code": "STRUCTURE_CONFIRMED_BY_REUPLOAD", "detail": "Re-uploaded wet lab PDF (2026-11, identical on re-supply 2026-11-24) confirms: sections on Wednesday; 2-week cycle Week1=Group A / Week2=Group B; section→group→time→seat map section1→Group1 09:00-11:00 (2415001-2415038 A / 2415039-2415076 B), section3→Group3 11:00-13:00 (2415149-2415184 A / 2415185-End B), section2→Group2 13:00-15:00 (2415077-2415112 A / 2415114-2415148 B). This matches the sessions encoded below exactly." },
+        { "code": "DATE_UNCONFIRMED_NOT_A_TIMELESS_EXAM", "detail": "DISTINCTION FROM THE EXAM RULE: the wet lab has NO CALENDAR DATE at all (only relative Week 1 / Week 2 labels), so the 'inherit the section time' rule cannot apply — there is no dated slot to place. It is therefore NOT an all-day event and NOT a time-less exam; it is an unanchored placeholder (day/date null) that emits nothing until the block's first calendar Wednesday is confirmed. Naively anchoring Week 1 to the committed ChemSketch Wednesday 2026-09-30 would overlap the same course's ChemSketch Group-A batches at 09:00-11:00, so it stays unanchored rather than risking false busy." },
         { "code": "LOCATION_MULTI_UNCONFIRMED", "detail": "Source states both Pharmaceutical Chemistry Lab, Old Building 2nd floor, and Organic Chemistry Lab, New Building 4th floor. Exact room allocation per section is not confirmed." }
       ]
     },
@@ -514,9 +580,9 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "SPLIT_TRACK_BOTH_HALVES_2026_11_25", "detail": "Department notice (Pharm. Microbiology & Antimicrobials 02-06-04302 | F_26): on Wed 2026-11-25 BOTH Group A and Group B carry out practical work and take the suspension test. This event is the practical-work column (Microbiology lab, 8th floor). Times and group/subdivision mapping taken verbatim from the notice table." },
+        { "code": "SPLIT_TRACK_BOTH_HALVES_2026_11_25", "detail": "Department notice (Pharm. Microbiology & Antimicrobials 02-06-04302 | F_26): on Wed 2026-11-25 BOTH Group A and Group B carry out practical work and take the suspension test. This event is the practical-work column (Microbiology lab, 8th floor). Times and group/subdivision mapping taken verbatim from the notice table (NOT inherited — the table supplies the times)." },
         { "code": "SUPERSEDES_WEEKLY_THIS_DATE", "detail": "Replaces the standing weekly PN 8 practical on 2026-11-25 (the weekly is windowed to skip that date). Different structure: 1-hour staggered slots by subdivision instead of the weekly 1h50 per-group bands." },
-        { "code": "CLEAN_ADJACENCY_WITH_PHYTOCHEM_EXAM", "detail": "CORRECTION (2026-11-24): an earlier note here called this a possible cross-course overlap 'consistent with the DI_VS_BP doctrine'. The DI_VS_BP premise was a misread (removed) and, now that the Phytochemistry 2026-11-25 A-half practical exam is encoded, the per-student math shows the Micro split-track and the Phytochem exam are SEQUENCED without overlap (e.g. 2A: micro lab 9-10, micro hall 10-11, phytochem 11-12). No clash; no patch needed." }
+        { "code": "CLEAN_ADJACENCY_WITH_PHYTOCHEM_EXAM", "detail": "On 2026-11-25 the Micro split-track and the Phytochemistry I A-half practical exam are SEQUENCED per student without overlap (e.g. 2A: micro lab 9-10, micro hall 10-11, phytochem 11-12). No cross-course clash; no patch needed." }
       ]
     },
     {
@@ -540,7 +606,7 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "SPLIT_TRACK_BOTH_HALVES_2026_11_25", "detail": "Exam column of the same 2026-11-25 notice (Lecture Hall, 8th floor). Mapping verbatim; note it is the complement of the practical column (e.g. 2A practical 09-10 / 2A exam 10-11), so each half swaps lab and hall hourly." },
+        { "code": "SPLIT_TRACK_BOTH_HALVES_2026_11_25", "detail": "Exam column of the same 2026-11-25 notice (Lecture Hall, 8th floor). Mapping verbatim from the table (NOT inherited); complement of the practical column (e.g. 2A practical 09-10 / 2A exam 10-11)." },
         { "code": "BUILDING_INFERRED_FROM_FLOOR", "detail": "Notice prints 'Lecture Hall- 8th floor' without a building. Floor 8 matches the standing New-Building microbiology practical (New 8); no Old-Building 8th floor appears anywhere in the dataset, so building is inferred 'new' and flagged, not asserted. Confirm with department." }
       ]
     },
@@ -565,7 +631,7 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "SECTION10_SPLIT_TRACK_BOTH_HALVES", "detail": "Department announcement (02-06-04302 | F_26, Nov 29, 'Section 10: Cup plate exam + practical exam'): Wed 2026-12-02 both A & B carry out the practical exam AND the cup plate exam. This event is the practical-exam column (Microbiology lab, 8th floor). Mapping verbatim; identical hour/subdivision layout to the 2026-11-25 split track." },
+        { "code": "SECTION10_SPLIT_TRACK_BOTH_HALVES", "detail": "Department announcement (02-06-04302 | F_26, Nov 29, 'Section 10: Cup plate exam + practical exam'): Wed 2026-12-02 both A & B carry out the practical exam AND the cup plate exam. This event is the practical-exam column (Microbiology lab, 8th floor). Mapping verbatim from the table (NOT inherited); identical hour/subdivision layout to the 2026-11-25 split track." },
         { "code": "SUPERSEDES_WEEKLY_THIS_DATE", "detail": "Replaces the standing weekly PN 8 practical on 2026-12-02 (weekly windowed: w1 ends 24/11, w2 resumes 3/12, so 25/11 and 2/12 both excluded)." },
         { "code": "CLEAN_ADJACENCY_WITH_PHYTOCHEM_EXAM", "detail": "On 2026-12-02 the Micro practical-exam and the Phytochemistry I B-half exam are sequenced per student without overlap (e.g. 2B: cup-plate 9-10, practical-exam 10-11, phytochem 11-12). No cross-course clash." }
       ]
@@ -591,7 +657,7 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "SECTION10_SPLIT_TRACK_BOTH_HALVES", "detail": "Cup-plate column of the same 2026-12-02 announcement (Lecture Hall, 8th floor). Complement of the practical column (2B cup-plate 9-10 / 2B practical 10-11, etc.). Exam prep per notice: solve a cup plate problem with every calculation step + graph in full detail; draw a fully labelled cup plate sketch." },
+        { "code": "SECTION10_SPLIT_TRACK_BOTH_HALVES", "detail": "Cup-plate column of the same 2026-12-02 announcement (Lecture Hall, 8th floor). Mapping verbatim from the table (NOT inherited); complement of the practical column (2B cup-plate 9-10 / 2B practical 10-11, etc.). Exam prep per notice: solve a cup plate problem with every calculation step + graph in full detail; draw a fully labelled cup plate sketch." },
         { "code": "BUILDING_INFERRED_FROM_FLOOR", "detail": "Notice prints 'Lecture Hall- 8th floor' without a building; floor 8 matches the New-Building microbiology lab (no Old-8 exists in the dataset), so building inferred 'new' and flagged. Same inference as the 2026-11-25 suspension-exam hall." }
       ]
     },
@@ -613,7 +679,7 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "PRACTICAL_EXAM_BITTER_ALMOND_OIL", "detail": "Department sheet (PharmD Phytochemistry I, 3rd year / 5th semester): practical exam on volatile oils — bitter almond oil assay, at 5th floor phytochemistry lab, New Building. A halves attend 2026-11-25 (3A 9:30-10:30, 2A 11-12, 1A 1-2); B halves 2026-12-02. Times verbatim from the table." },
+        { "code": "PRACTICAL_EXAM_BITTER_ALMOND_OIL", "detail": "Department sheet (PharmD Phytochemistry I, 3rd year / 5th semester): practical exam on volatile oils — bitter almond oil assay, at 5th floor phytochemistry lab, New Building. A halves attend 2026-11-25 (3A 9:30-10:30, 2A 11-12, 1A 1-2); B halves 2026-12-02. Times verbatim from the table (NOT inherited)." },
         { "code": "SUPERSEDES_ROTATION_THIS_DATE", "detail": "Replaces the weekly Phytochem rotation on 2026-11-25 (rotation windowed off that date). Different times from the weekly (9:30-10:30 / 11-12 / 1-2 vs weekly 9-10:50 / 11-12:50 / 13-14:50)." },
         { "code": "EXTERNAL_SEATS_ADVISORY", "detail": "The sheet lists, per half, a '+' seat roster of cross-year/external students (prefixes 2015 / 1915 / 2315 / 2615 / 2215 / 2115 etc.) folding into that half. Encoded at group+subdivision granularity; the seat lists are recorded here as advisory (same doctrine as ChemSketch / Organic batch seats), not promoted to 2415 subdivisions." },
         { "code": "CLEAN_ADJACENCY_WITH_MICRO", "detail": "On 2026-11-25 the Phytochem A-exam and the Micro split-track are sequenced per student without overlap (e.g. 2A: micro lab 9-10, micro hall 10-11, phytochem 11-12). No cross-course clash." }
@@ -637,7 +703,7 @@
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "PRACTICAL_EXAM_BITTER_ALMOND_OIL", "detail": "B-half date of the same Phytochemistry I practical-exam sheet: 3B 9:30-10:30, 2B 11-12, 1B 1-2, at 5th floor phytochemistry lab, New Building. Times verbatim." },
+        { "code": "PRACTICAL_EXAM_BITTER_ALMOND_OIL", "detail": "B-half date of the same Phytochemistry I practical-exam sheet: 3B 9:30-10:30, 2B 11-12, 1B 1-2, at 5th floor phytochemistry lab, New Building. Times verbatim from the table (NOT inherited)." },
         { "code": "SUPERSEDES_ROTATION_THIS_DATE", "detail": "Replaces the weekly Phytochem rotation on 2026-12-02 (rotation windowed off that date)." },
         { "code": "EXTERNAL_SEATS_ADVISORY", "detail": "Per-half '+' seat roster of cross-year/external students (2015 / 1915 / 2315 / 2615 / 2215 / 2115 prefixes) recorded as advisory; encoded at group+subdivision granularity, not promoted to 2415 subdivisions." },
         { "code": "CLEAN_ADJACENCY_WITH_MICRO", "detail": "On 2026-12-02 the Phytochem B-exam and the Micro Section-10 split-track are sequenced per student without overlap (e.g. 2B: cup-plate 9-10, practical-exam 10-11, phytochem 11-12). No cross-course clash." }
@@ -650,27 +716,24 @@
       "title": { "en": "Pharmaceutics III — Theo-practical exam (all students)" },
       "day": "Tuesday",
       "date": "2026-12-08",
-      "endDate": null,
-      "allDay": true,
       "sessions": [
-        { "group": 1, "subdivision": null, "start": null, "end": null },
-        { "group": 2, "subdivision": null, "start": null, "end": null },
-        { "group": 3, "subdivision": null, "start": null, "end": null }
+        { "group": 3, "subdivision": null, "start": "09:00", "end": "10:50" },
+        { "group": 1, "subdivision": null, "start": "11:00", "end": "12:50" },
+        { "group": 2, "subdivision": null, "start": "13:00", "end": "14:50" }
       ],
-      "location": { "building": "new", "floor": null, "room": null },
-      "shorthand": null,
+      "location": { "building": "new", "floor": 3, "room": null },
+      "shorthand": "PN 3 Pharmaceutics III (Theo-Practical Exam)",
       "displayCode": "Pharmaceutics III — Theo-practical exam (Tue 8/12, New Building lab). Per-student assigned times are in the unattached 'Exam distribution-ceutics 3.pdf'; higher-level students attend 11 am New Building lab. Strict: attend only your assigned time, no redo. Bring calculators.",
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
         { "code": "THEO_PRACTICAL_EXAM_ALL_STUDENTS", "detail": "Department announcement (Pharmaceutics III 02-06-01304-F_26, Nov 28): theo-practical exam Tue 2026-12-08 for all students; bring calculators; strictly assigned times, no chance for exam redo." },
-        { "code": "PER_STUDENT_TIMES_IN_UNATTACHED_PDF", "detail": "The detailed per-student time/room distribution is in 'Exam distribution-ceutics 3.pdf' which was NOT supplied, so no per-group hour blocks can be encoded; recorded as an all-day notice (compare.js busy math ignores all-day events, so no false busy/free) with building 'new' from the notice. Paste the PDF to convert to timed per-group blocks (and re-evaluate the weekly window)." },
-        { "code": "HIGHER_LEVELS_11AM_NEW_LAB", "detail": "Notice: students from higher levels attend 11 am in the New Building lab. Advisory only; no Y4/Y5 events created (no distribution supplied)." },
-        { "code": "WEEKLY_PRACTICAL_WINDOWED_OFF_THIS_DATE", "detail": "The standing Tuesday Pharmaceutics III practical is windowed (frag1 ends 2026-12-07, frag2 resumes 2026-12-09) so it does not falsely show practical bands busy on the 2026-12-08 exam day." }
+        { "code": "TIME_INHERITED_FROM_SECTION_NO_ALLDAY", "detail": "The per-student time/room distribution is in 'Exam distribution-ceutics 3.pdf' which was NOT supplied. Per the standing rule (an exam with no provided time inherits its section's timing; never all-day), the bands are copied from the Pharmaceutics III weekly practical section (g3 09-10:50, g1 11-12:50, g2 13-14:50, New 3) so the exam blocks the real slot on the grid (true busy). The weekly is windowed off 2026-12-08 (frag1 ends 12/07, frag2 resumes 12/09) so this timed exam does not double-book the same course. If the PDF later gives different per-group hours, override these bands. (Earlier this was an all-day notice that compare.js hid from busy math; that is now corrected.)" },
+        { "code": "HIGHER_LEVELS_11AM_NEW_LAB", "detail": "Notice: students from higher levels attend 11 am in the New Building lab. Advisory only; no Y4/Y5 events created (no distribution supplied)." }
       ]
     },
     {
-      "id": "pharmd-y3-basic-pharma-22nov-both-halves-notice",
+      "id": "pharmd-y3-basic-pharma-22nov-both-halves",
       "courseId": "02-06-02305",
       "type": "practical",
       "title": {
@@ -679,26 +742,24 @@
       },
       "day": "Sunday",
       "date": "2026-11-22",
-      "endDate": null,
-      "allDay": true,
       "sessions": [
-        { "group": 1, "subdivision": null, "start": null, "end": null },
-        { "group": 2, "subdivision": null, "start": null, "end": null },
-        { "group": 3, "subdivision": null, "start": null, "end": null }
+        { "group": 1, "subdivision": null, "start": "09:00", "end": "10:50" },
+        { "group": 3, "subdivision": null, "start": "11:00", "end": "12:50" },
+        { "group": 2, "subdivision": null, "start": "13:00", "end": "14:50" }
       ],
       "location": null,
       "shorthand": null,
-      "displayCode": "Basic Pharmacology — Sun 22/11 attendance notice: both A & B halves attend; A → Wet Lab 7F New, B → Lecture Hall 6F New. (No clock time in the notice; the standing weekly already marks all Y3 groups busy 09:00–14:50 on 22/11, so this is recorded all-day to add the room split without inventing a time.)",
+      "displayCode": "Basic Pharmacology — Sun 22/11: both A & B halves attend; A → Wet Lab 7F New, B → Lecture Hall 6F New. (No clock time in the notice, so the bands are inherited from the BP weekly section per the standing rule; the weekly is windowed off 22/11 so this timed notice does not double-book. Group→half mapping is unresolved, so the split rooms are recorded as metadata, location left null.)",
       "validFrom": null,
       "validUntil": null,
       "sourceReview": [
         { "code": "DATE_CORRECTED_FROM_ANNOUNCEMENT", "detail": "Instructor notice printed 'Tomorrow's section (22/10/2026)'; per department correction the Basic Pharmacology section is 22/11/2026 (Sunday). Encoded on 2026-11-22." },
         { "code": "ATTENDANCE_OVERRIDE_BOTH_HALVES", "detail": "Normal A/B weekly alternation suspended this date: BOTH halves attend, at split rooms (A: Wet Lab 7F New; B: Lecture Hall 6F New)." },
-        { "code": "TIME_UNCONFIRMED_KEPT_ALL_DAY", "detail": "The notice states no clock time. The standing weekly (pharmd-s5-basic-pharmacology-practical, every-week-all-groups) already marks every Y3 group busy across 09:00–14:50 on 22/11, so a timed override would add no busy correctness and would assert a time the source does not give. Therefore encoded allDay=true: compare.js busy math ignores all-day events (timedEventsOnDate filters !allDay), so no false busy/free and no polluted common-free-windows, while the room split and both-halves attendance remain visible in the all-day strip. (Earlier rationale cited a collision with the DI w10 tutorial; that was based on the now-retracted DI_VS_BP misread — DI tutorials are staggered vs BP, so there is no collision to avoid. The all-day choice stands on the no-clock-time + weekly-already-covers-busy grounds alone.)" },
-        { "code": "SESSION_GROUP_REQUIRED_BY_VALIDATOR", "detail": "CI fix: the validator asserts every session carries a group. The notice uses three group-tagged all-day sessions (1, 2, 3) with subdivision omitted (both halves) and null start/end under allDay=true; the engine reads the all-day occurrence from the event date and uses the session rows only for filtering, so no timed interval is asserted." },
-        { "code": "BP_WEEKLY_NO_SUBDIVISION", "detail": "The standing weekly encodes Basic Pharmacology with no A/B subdivisions, yet this notice speaks of A and B halves at two rooms. The A/B structure (and which numbered groups' halves are A vs B) is not resolvable from any supplied source; the notice's room split is recorded here as metadata, not as a resolved per-subdivision timed schedule." },
-        { "code": "SEMANTICS_A_B_AS_COURSE_HALVES", "detail": "No seat ranges or practical-group numbers are printed (unlike the ChemSketch/Organic batch sheets), so 'group A and B' is read as the course-wide A/B halves applying to every Y3 practical group; the event is unfiltered within the semester-5 (Y3) dataset, so its blast radius is Y3 only." },
-        { "code": "COURSE_CODE_FROM_GROUP_TITLE", "detail": "Course id 02-06-02305 parsed from the WhatsApp group title 'Basic Pharmacology-02-06-02305-F_26'; the -F_26 suffix is treated as a section/branch tag, not part of the code. Verified present in courses.json (no course append needed)." }
+        { "code": "TIME_INHERITED_FROM_SECTION_NO_ALLDAY", "detail": "The notice states no clock time. Per the standing rule (no time → inherit the section's timing; never all-day), the bands are copied from the BP weekly section (g1 09-10:50, g3 11-12:50, g2 13-14:50) so 22/11 blocks the real slot on the grid (true busy). The BP weekly is windowed off 22/11 (fragments w1 ends 11/21, w2 resumes 11/23) so this timed notice does not double-book the same course. (Earlier this was an all-day notice hidden from busy math; corrected now.) The DI w10 tutorial on 22/11 is staggered vs these bands, so no per-student clash." },
+        { "code": "ROOM_SPLIT_METADATA_ONLY", "detail": "The notice gives rooms by HALF (A→7F, B→6F), but the BP weekly carries no A/B subdivisions and no source resolves which numbered group is A vs B, so a single per-group room cannot be asserted; location is left null and the split rooms live in displayCode/sourceReview. Busy TIME is what the grid needs and is correct; room detail is advisory." },
+        { "code": "SESSION_GROUP_REQUIRED_BY_VALIDATOR", "detail": "Validator shape: every session carries a group. Three group-tagged sessions (1, 2, 3) with subdivision omitted (both halves) and real start/end inherited from the section; no allDay field." },
+        { "code": "SEMANTICS_A_B_AS_COURSE_HALVES", "detail": "No seat ranges or practical-group numbers are printed, so 'group A and B' is read as the course-wide A/B halves applying to every Y3 practical group; the event is unfiltered within the semester-5 (Y3) dataset, so its blast radius is Y3 only." },
+        { "code": "COURSE_CODE_FROM_GROUP_TITLE", "detail": "Course id 02-06-02305 parsed from the WhatsApp group title 'Basic Pharmacology-02-06-02305-F_26'; the -F_26 suffix is treated as a section/branch tag, not part of the code. Verified present in courses.json." }
       ]
     }
   ]
