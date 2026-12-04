@@ -1,9 +1,16 @@
 {
-  "events": [],
+  "events": [
+    { "id": "clinical-s1-final-social-issues", "courseId": "community-issues", "type": "examination", "title": { "en": "Social Issues (Final)" }, "date": "2026-12-20", "start": "09:00", "end": "10:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Social Issues" },
+    { "id": "clinical-s1-final-organic-i", "courseId": "05-PC-101", "type": "examination", "title": { "en": "Pharmaceutical Organic Chemistry-I (Final)" }, "date": "2026-12-27", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmaceutical Organic Chemistry-I" },
+    { "id": "clinical-s1-final-it", "courseId": "00-NP-101", "type": "examination", "title": { "en": "Information Technology (Final + 30 min written practical)" }, "date": "2026-12-30", "start": "09:00", "end": "10:30", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Information Technology (+30 min practical)", "sourceReview": [ { "code": "PLUS_30MIN_PRACTICAL", "detail": "Printed '(9 – 10) + 30 min Practical written'; end extended to 10:30." } ] },
+    { "id": "clinical-s1-final-medicinal-plants", "courseId": "06-PG-101", "type": "examination", "title": { "en": "Medicinal Plants (Final)" }, "date": "2027-01-03", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Medicinal Plants" },
+    { "id": "clinical-s1-final-pharmacy-orientation", "courseId": "09-PP-101", "type": "examination", "title": { "en": "Pharmacy Orientation (Final)" }, "date": "2027-01-12", "start": "09:00", "end": "10:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmacy Orientation" },
+    { "id": "clinical-s1-final-mathematics", "courseId": "00-NP-102", "type": "examination", "title": { "en": "Mathematics (Final)" }, "date": "2027-01-16", "start": "09:00", "end": "10:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Mathematics" },
+    { "id": "clinical-s1-final-medical-terminology", "courseId": "02-PO-101", "type": "examination", "title": { "en": "Medical Terminology (Final)" }, "date": "2027-01-20", "start": "09:00", "end": "10:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Medical Terminology" },
+    { "id": "clinical-s1-final-analytical-i", "courseId": "07-PA-101", "type": "examination", "title": { "en": "Pharmaceutical Analytical Chemistry-I (Final)" }, "date": "2027-01-09", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmaceutical Analytical Chemistry-I" }
+  ],
   "sourceReview": [
-    {
-      "code": "EXAM_TIMETABLE_NOT_YET_PUBLISHED",
-      "detail": "No Clinical Pharmacy Semester 1 exam timetable was supplied. The college-wide mid-term table covers the non-clinical PharmD ladder only, so it does not apply here. The college-wide mid-term blackout still suppresses lectures and practicals 2026-10-31 to 2026-11-05."
-    }
+    { "code": "FINALS_FROM_COLLEGE_TABLE", "detail": "First-term finals, Pharm D-Clinical table, Level 1 column. Orals immediately after each written ('الشفوي بعد الامتحان علطول'), no printed duration → not separate events. Rooms: footer pool New Building ground + 3rd floor; stored building=new floor=null." },
+    { "code": "EXAM_CONDUCT_RULES", "detail": "Advisory only: university ID card required; no phones/smart watches; arrive 15 min early; lifts restricted to medical cases and pregnant students." }
   ]
 }
