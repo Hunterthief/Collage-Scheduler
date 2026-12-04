@@ -54,13 +54,20 @@ function sessionMatchesStudent(session, studentId) {
   const sid = normalizeStudentId(studentId);
   if (!sid) return true;
 
-  if (Array.isArray(session.students)) {
-    if (session.students.map(normalizeStudentId).includes(sid)) return true;
-  }
+  const hasStudents = Array.isArray(session.students) && session.students.length > 0;
+  const hasRange = session.from != null || session.to != null;
 
-  if (session.from == null && session.to == null) return true;
+  // No seat restriction at all → applies to everyone.
+  if (!hasStudents && !hasRange) return true;
 
-  return idInRange(sid, session.from, session.to);
+  // Explicit individual seat list.
+  if (hasStudents && session.students.map(normalizeStudentId).includes(sid)) return true;
+
+  // ID range seat.
+  if (hasRange) return idInRange(sid, session.from, session.to);
+
+  // students-only session and this ID is not listed → does NOT match.
+  return false;
 }
 
 function sessionMatchesTarget(
@@ -427,7 +434,6 @@ export function buildInstitutionOccurrences(
         diagnostics.errors.push(
           `Institution event ${event.id} has invalid shorthand "${event.shorthand}": ${err.message}`
         );
-        parsed = null;
       }
     }
     const location = event.location ?? parsed?.location ?? null;
