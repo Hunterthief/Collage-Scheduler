@@ -1,9 +1,16 @@
 {
-  "events": [],
+  "events": [
+    { "id": "clinical-s3-final-basic-pharmacology", "courseId": "02-PO-304", "type": "examination", "title": { "en": "Basic Pharmacology (Final)" }, "date": "2026-12-26", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Basic Pharmacology" },
+    { "id": "clinical-s3-final-dosage-forms-i", "courseId": "01-PT-302", "type": "examination", "title": { "en": "Pharmaceutical Dosage Forms-I (Final)" }, "date": "2026-12-29", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmaceutical Dosage Forms-I" },
+    { "id": "clinical-s3-final-biochemistry-i", "courseId": "08-PB-302", "type": "examination", "title": { "en": "Biochemistry-I (Final)" }, "date": "2027-01-02", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Biochemistry-I" },
+    { "id": "clinical-s3-final-physiology", "courseId": "02-PO-303", "type": "examination", "title": { "en": "Physiology and Pathophysiology (Final)" }, "date": "2027-01-05", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Physiology and Pathophysiology" },
+    { "id": "clinical-s3-final-organic-iii", "courseId": "05-PC-303", "type": "examination", "title": { "en": "Pharmaceutical Organic Chemistry-III (Final)" }, "date": "2027-01-10", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmaceutical Organic Chemistry-III" },
+    { "id": "clinical-s3-final-scientific-writing", "courseId": "09-PP-303", "type": "examination", "title": { "en": "Scientific Writing and Communication skills (Final)" }, "date": "2027-01-13", "start": "09:00", "end": "10:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Scientific Writing and Communication skills" },
+    { "id": "clinical-s3-final-pharmacognosy-ii", "courseId": "06-PG-303", "type": "examination", "title": { "en": "Pharmacognosy-II (Final)" }, "date": "2027-01-17", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Pharmacognosy-II" },
+    { "id": "clinical-s3-final-critical-thinking", "courseId": "02-NP-304", "type": "examination", "title": { "en": "Critical Thinking (Final)" }, "date": "2027-01-21", "start": "09:00", "end": "11:00", "groups": [1, 2], "location": { "building": "new", "floor": null, "room": null }, "displayCode": "Final — Critical Thinking" }
+  ],
   "sourceReview": [
-    {
-      "code": "EXAM_TIMETABLE_NOT_YET_PUBLISHED",
-      "detail": "No Clinical Pharmacy Semester 3 exam timetable was supplied. Add examination events here when the department publishes one; the college-wide mid-term blackout (2026-10-31 to 2026-11-05) already blocks lectures and practicals that week."
-    }
+    { "code": "FINALS_FROM_COLLEGE_TABLE", "detail": "Level 2 column. Orals after each written (not separate events). Rooms pool New ground+3, floor null." },
+    { "code": "EXAM_TIMETABLE_NOW_PUBLISHED", "detail": "Supersedes the earlier EXAM_TIMETABLE_NOT_YET_PUBLISHED note for this semester: finals are now published and encoded." }
   ]
 }
