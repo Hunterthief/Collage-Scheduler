@@ -42,25 +42,45 @@
       ]
     },
     {
-      "id": "pharmd-s5-basic-pharmacology-practical-w2",
-      "courseId": "02-06-02305",
-      "type": "practical",
-      "day": "Sunday",
-      "sessions": [
-        { "group": 1, "start": "09:00", "end": "10:50" },
-        { "group": 3, "start": "11:00", "end": "12:50" },
-        { "group": 2, "start": "13:00", "end": "14:50" }
-      ],
-      "location": { "building": "new", "floor": 7, "room": null },
-      "shorthand": "PN 7 Basic Pharmacology",
-      "displayCode": "PN 7 Basic Pharmacology",
-      "validFrom": "2026-11-23",
-      "validUntil": null,
-      "sourceReview": [
-        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "RESUMED_AFTER_2026_11_22_NOTICE", "detail": "Resumes 2026-11-23 after the 2026-11-22 timed both-halves notice." }
-      ]
-    },
+  "id": "pharmd-s5-basic-pharmacology-practical-w2a",
+  "courseId": "02-06-02305",
+  "type": "practical",
+  "day": "Sunday",
+  "sessions": [
+    { "group": 1, "start": "09:00", "end": "10:50" },
+    { "group": 3, "start": "11:00", "end": "12:50" },
+    { "group": 2, "start": "13:00", "end": "14:50" }
+  ],
+  "location": { "building": "new", "floor": 7, "room": null },
+  "shorthand": "PN 7 Basic Pharmacology",
+  "displayCode": "PN 7 Basic Pharmacology",
+  "validFrom": "2026-11-23",
+  "validUntil": "2026-12-05",
+  "sourceReview": [
+    { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
+    { "code": "WINDOWED_AROUND_2026_12_06_FINAL", "detail": "Ends 2026-12-05 because Sun 2026-12-06 is the seat-assigned Basic Pharmacology FINAL PRACTICAL (exams.json), which replaces the weekly that day. Resumes 2026-12-07 (fragment w2b). 29/11 remains covered here." }
+  ]
+},
+{
+  "id": "pharmd-s5-basic-pharmacology-practical-w2b",
+  "courseId": "02-06-02305",
+  "type": "practical",
+  "day": "Sunday",
+  "sessions": [
+    { "group": 1, "start": "09:00", "end": "10:50" },
+    { "group": 3, "start": "11:00", "end": "12:50" },
+    { "group": 2, "start": "13:00", "end": "14:50" }
+  ],
+  "location": { "building": "new", "floor": 7, "room": null },
+  "shorthand": "PN 7 Basic Pharmacology",
+  "displayCode": "PN 7 Basic Pharmacology",
+  "validFrom": "2026-12-07",
+  "validUntil": null,
+  "sourceReview": [
+    { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
+    { "code": "RESUMED_AFTER_2026_12_06_FINAL", "detail": "Resumes 2026-12-07; covers 13/12 onward (13/12 coexists with the DI Group-B final via the usual DI/BP stagger)." }
+  ]
+}
     {
       "id": "pharmd-s5-drug-information-tutorial-w02-a-2026-09-27",
       "courseId": "02-06-09305",
