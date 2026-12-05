@@ -55,10 +55,10 @@
       "shorthand": "PN 7 Basic Pharmacology",
       "displayCode": "PN 7 Basic Pharmacology",
       "validFrom": "2026-11-23",
-      "validUntil": "2026-12-05",
+      "validUntil": "2026-12-12",
       "sourceReview": [
         { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "WINDOWED_AROUND_2026_12_06_FINAL", "detail": "Ends 2026-12-05 because Sun 2026-12-06 is the seat-assigned Basic Pharmacology FINAL PRACTICAL (exams.json), which replaces the weekly that day. Covers 29/11. Resumes 2026-12-07 (w2b)." }
+        { "code": "WINDOWED_AROUND_2026_12_13_FINAL", "detail": "Ends 2026-12-12 because Sun 2026-12-13 is the seat-assigned Basic Pharmacology FINAL PRACTICAL (exams.json), postponed from 6/12 by the department Teams notice; the final replaces the weekly that day. Covers 29/11 and 6/12 (6/12 runs the normal weekly again). Resumes 2026-12-14 (w2b)." }
       ]
     },
     {
@@ -74,11 +74,11 @@
       "location": { "building": "new", "floor": 7, "room": null },
       "shorthand": "PN 7 Basic Pharmacology",
       "displayCode": "PN 7 Basic Pharmacology",
-      "validFrom": "2026-12-07",
+      "validFrom": "2026-12-14",
       "validUntil": null,
       "sourceReview": [
         { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "RESUMED_AFTER_2026_12_06_FINAL", "detail": "Resumes 2026-12-07; covers 13/12 onward, coexisting with the DI Group-B final via the usual DI/BP stagger." }
+        { "code": "RESUMED_AFTER_2026_12_13_FINAL", "detail": "Resumes 2026-12-14 after the postponed seat-assigned final on 13/12 (which replaces the weekly that Sunday). With term end 2026-12-17 no Sunday remains in this window, so the fragment currently emits nothing; kept for the standing weekly rule and any term extension." }
       ]
     },
     {
