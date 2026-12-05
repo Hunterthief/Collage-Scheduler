@@ -1,7 +1,7 @@
 {
   "events": [
     {
-      "id": "pharmd-s5-scientific-writing-practical",
+      "id": "pharmd-s5-scientific-writing-practical-w1",
       "courseId": "02-06-09304",
       "type": "practical",
       "day": "Saturday",
@@ -14,9 +14,54 @@
       "shorthand": "PN 6 Scientific Writing and Communication skills",
       "displayCode": "PN 6 Scientific Writing and Communication skills",
       "validFrom": null,
+      "validUntil": "2026-12-04",
+      "sourceReview": [
+        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 6 Scientific Writing and Communication skills is every week for every group." },
+        { "code": "WINDOWED_OFF_2026_12_05_ONLINE", "detail": "Ends 2026-12-04 because Sat 2026-12-05 is an off-day and the section is held ONLINE at 20:00 (dated online event). Resumes 2026-12-06 (w2, covers 12/12)." }
+      ]
+    },
+    {
+      "id": "pharmd-s5-scientific-writing-practical-online-2026-12-05",
+      "courseId": "02-06-09304",
+      "type": "practical",
+      "title": { "en": "Scientific Writing and Communication skills — Online section (5/12)" },
+      "day": "Saturday",
+      "date": "2026-12-05",
+      "sessions": [
+        { "group": 1, "start": "20:00", "end": "21:50" },
+        { "group": 2, "start": "20:00", "end": "21:50" },
+        { "group": 3, "start": "20:00", "end": "21:50" }
+      ],
+      "location": null,
+      "shorthand": null,
+      "displayCode": "PN 6 Scientific Writing and Communication skills (Online, Sat 5/12 8 PM)",
+      "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 6 Scientific Writing and Communication skills is every week for every group." }
+        { "code": "OFF_DAY_2026_12_05_ONLINE_8PM", "detail": "5-6 Dec 2026 off; the Scientific Writing section is held online at 8 PM on 5/12 instead of the in-person slots. Not postponed, so no cascade." },
+        { "code": "ALL_GROUPS_SINGLE_START", "detail": "Notice gives one online start (8 PM) with no per-group split; all three groups share 20:00." },
+        { "code": "DURATION_INHERITED_1H50", "detail": "End time not printed; 1h50 inherited from the standing section length (20:00-21:50). Verify." },
+        { "code": "LOCATION_NULL_ONLINE", "detail": "Live online session: location null, shorthand omitted, (Online) in displayCode (same convention as the Y5 online elective)." }
+      ]
+    },
+    {
+      "id": "pharmd-s5-scientific-writing-practical-w2",
+      "courseId": "02-06-09304",
+      "type": "practical",
+      "day": "Saturday",
+      "sessions": [
+        { "group": 3, "start": "13:00", "end": "14:50" },
+        { "group": 2, "start": "15:00", "end": "16:50" },
+        { "group": 1, "start": "17:00", "end": "18:50" }
+      ],
+      "location": { "building": "new", "floor": 6, "room": null },
+      "shorthand": "PN 6 Scientific Writing and Communication skills",
+      "displayCode": "PN 6 Scientific Writing and Communication skills",
+      "validFrom": "2026-12-06",
+      "validUntil": null,
+      "sourceReview": [
+        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 6 Scientific Writing and Communication skills is every week for every group." },
+        { "code": "RESUMED_AFTER_ONLINE_5_12", "detail": "Resumes 2026-12-06; covers Sat 12/12 in person. The 5/12 section ran online and was not postponed, so no collision/cascade here." }
       ]
     },
     {
@@ -55,17 +100,19 @@
       "shorthand": "PN 7 Basic Pharmacology",
       "displayCode": "PN 7 Basic Pharmacology",
       "validFrom": "2026-11-23",
-      "validUntil": "2026-12-12",
+      "validUntil": "2026-12-05",
       "sourceReview": [
         { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "WINDOWED_AROUND_2026_12_13_FINAL", "detail": "Ends 2026-12-12 because Sun 2026-12-13 is the seat-assigned Basic Pharmacology FINAL PRACTICAL (exams.json), postponed from 6/12 by the department Teams notice; the final replaces the weekly that day. Covers 29/11 and 6/12 (6/12 runs the normal weekly again). Resumes 2026-12-14 (w2b)." }
+        { "code": "WINDOWED_OFF_2026_12_06_OFF_DAY", "detail": "Ends 2026-12-05: Sun 2026-12-06 is an official off-day (5-6 Dec off). Covers 29/11. The 6/12 section is postponed; the BP final now sits 13/12 (exams.json) and supersedes the weekly that day, so the displaced section cascades to the 20/12 make-up." }
       ]
     },
     {
-      "id": "pharmd-s5-basic-pharmacology-practical-w2b",
+      "id": "pharmd-s5-basic-pharmacology-practical-makeup-2026-12-20",
       "courseId": "02-06-02305",
       "type": "practical",
+      "title": { "en": "Basic Pharmacology — Make-up section (postponed from 6/12)" },
       "day": "Sunday",
+      "date": "2026-12-20",
       "sessions": [
         { "group": 1, "start": "09:00", "end": "10:50" },
         { "group": 3, "start": "11:00", "end": "12:50" },
@@ -73,12 +120,13 @@
       ],
       "location": { "building": "new", "floor": 7, "room": null },
       "shorthand": "PN 7 Basic Pharmacology",
-      "displayCode": "PN 7 Basic Pharmacology",
-      "validFrom": "2026-12-14",
+      "displayCode": "PN 7 Basic Pharmacology — Make-up section (Sun 20/12)",
+      "validFrom": null,
       "validUntil": null,
       "sourceReview": [
-        { "code": "EVERY_WEEK_ALL_GROUPS", "detail": "Department input: PN 7 Basic Pharmacology is every week for every group." },
-        { "code": "RESUMED_AFTER_2026_12_13_FINAL", "detail": "Resumes 2026-12-14 after the postponed seat-assigned final on 13/12 (which replaces the weekly that Sunday). With term end 2026-12-17 no Sunday remains in this window, so the fragment currently emits nothing; kept for the standing weekly rule and any term extension." }
+        { "code": "POSTPONED_FROM_0612_OFF_DAY", "detail": "5-6 Dec off; the 6/12 BP section is postponed one week. Its 13/12 target is occupied by the seat-assigned BP FINAL (exams.json), which supersedes the weekly that day, so per the cascade rule the section shifts one more week to 20/12 (consolidating the displaced regular 13/12 weekly)." },
+        { "code": "MAKEUP_AFTER_TERM_WINDOW", "detail": "20/12 is after term end 2026-12-17; encoded as a dated event so it emits regardless of the teaching window. Verify the department intends a post-term make-up." },
+        { "code": "TIME_INHERITED_FROM_SECTION_NO_ALLDAY", "detail": "Bands inherited from the standing BP weekly per the standing rule; never all-day." }
       ]
     },
     {
